@@ -1,0 +1,60 @@
+@startuml
+' Лабораторная работа № 5. Диаграмма последовательности (Sequence)
+' Завершённый участок проекта: публикация отзыва с двумя фотографиями
+skinparam monochrome true
+skinparam shadowing false
+autonumber
+
+actor "Автор" as Author
+participant ":ReviewEditor" as Editor
+participant ":PhotoValidator" as Validator
+participant "pkg:StagingPackage" as Pkg
+participant ":PortalService" as Service
+participant ":PortalStorage" as Storage
+
+Author -> Editor : опубликовать(id, текст, фото)
+activate Editor
+
+Editor -> Validator : проверитьСнимки(фото)
+activate Validator
+Validator --> Editor : снимкиКорректны
+deactivate Validator
+
+create Pkg
+Editor --> Pkg : <<create>> (id, текст, фото)
+activate Pkg
+deactivate Pkg
+
+Editor -> Service : отправитьПакет(pkg) {0..3000 мс}
+activate Service
+
+Service -> Storage : записатьТекстИСнимок(1)
+activate Storage
+Storage --> Service : ok
+deactivate Storage
+
+Service -> Storage : записатьСнимок(2)
+
+alt оба снимка успешно записаны
+  activate Storage
+  Storage --> Service : ok
+  Service -> Storage : зафиксировать()
+  Storage --> Service : publicationId
+  deactivate Storage
+  Service --> Editor : опубликован(publicationId)
+  Editor --> Author : показатьУспех(publicationId)
+else ошибка записи 2-го снимка (SYS-NF-02)
+  activate Storage
+  Storage --> Service : ошибкаЗаписи
+  Service -> Storage : очиститьВременные()
+  Storage --> Service : очищено
+  deactivate Storage
+  Service --> Editor : отказПубликации(причина)
+  deactivate Service
+  Editor --> Author : сохранитьЧерновик(причина)
+end
+
+Editor -> Pkg : удалитьПакет()
+destroy Pkg
+deactivate Editor
+@enduml

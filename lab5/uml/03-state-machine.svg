@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1190" height="760" viewBox="0 0 1190 760">
+  <rect x="0" y="0" width="1190" height="760" fill="#ffffff"/>
+
+  <defs>
+    <style>
+      text { font-family: 'Times New Roman', Times, serif; fill: #000000; }
+      .bold { font-weight: bold; }
+      .italic { font-style: italic; }
+    </style>
+    <marker id="open-arrow" viewBox="0 0 14 12" refX="13" refY="6"
+            markerWidth="10.5" markerHeight="9.5" orient="auto-start-reverse">
+      <path d="M 1.5 1.2 L 13 6 L 1.5 10.8" fill="none" stroke="#000000"
+            stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="solid-arrow" viewBox="0 0 14 11" refX="13.2" refY="5.5"
+            markerWidth="10.5" markerHeight="8.8" orient="auto">
+      <polygon points="1,1 13.2,5.5 1,10" fill="#000000" stroke="#000000" stroke-width="1.1"/>
+    </marker>
+  </defs>
+
+  <rect x="14" y="14" width="1162" height="732" fill="none" stroke="#000" stroke-width="1.9"/>
+  <polygon points="14,14 506,14 506,38 494,48 14,48" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <text x="28" y="37" font-size="18"><tspan class="bold">state machine</tspan>  Жизненный цикл отзыва (Review)</text>
+  <circle cx="48" cy="212" r="11.5" fill="#000000"/>
+  <line x1="59.5" y1="212" x2="212" y2="212" stroke="#000" stroke-width="1.8" marker-end="url(#open-arrow)"/>
+  <text x="134" y="185" font-size="15.2" text-anchor="middle">/ инициализировать</text>
+  <text x="134" y="203" font-size="15.2" text-anchor="middle">(subjectId)</text>
+  <rect x="214" y="142" width="342" height="142" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
+  <line x1="214" y1="180" x2="556" y2="180" stroke="#000" stroke-width="1.5"/>
+  <text x="385.0" y="167" font-size="17.5" font-weight="bold" text-anchor="middle">Черновик (Draft)</text>
+  <text x="229" y="205" font-size="16">entry / привязать к месту или маршруту</text>
+  <text x="229" y="229" font-size="16">do / ввод текста; выбор до 2 снимков</text>
+  <text x="229" y="253" font-size="16">exit / зафиксировать снимок черновика</text>
+  <polyline points="315,142 315,94 445,94 445,140" fill="none" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <text x="380" y="83" font-size="15.8" text-anchor="middle">изменитьТекстИлиСнимки() / обновить черновик</text>
+  <rect x="765" y="142" width="378" height="142" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
+  <line x1="765" y1="180" x2="1143" y2="180" stroke="#000" stroke-width="1.5"/>
+  <text x="954.0" y="167" font-size="17.5" font-weight="bold" text-anchor="middle">Проверка и отправка (Validating)</text>
+  <text x="780" y="205" font-size="16">entry / создать пакет StagingPackage</text>
+  <text x="780" y="229" font-size="16">do / проверка контракта и запись снимков 1..2</text>
+  <text x="780" y="253" font-size="16">exit / закрыть сеанс передачи</text>
+  <line x1="556" y1="196" x2="763" y2="196" stroke="#000" stroke-width="1.8" marker-end="url(#open-arrow)"/>
+  <text x="659" y="172" font-size="16" text-anchor="middle">опубликовать()</text>
+  <text x="659" y="190" font-size="16" text-anchor="middle">[текст заполнен]</text>
+  <polyline points="815,284 815,342 472,342 472,286" fill="none" stroke="#000" stroke-width="1.8" marker-end="url(#open-arrow)"/>
+  <text x="644" y="366" font-size="15.8" text-anchor="middle">ошибкаВложения [сбой записи 2-го снимка или сети]</text>
+  <text x="644" y="386" font-size="15.8" text-anchor="middle">/ очистить временную запись на портале</text>
+  <rect x="765" y="452" width="378" height="128" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
+  <line x1="765" y1="490" x2="1143" y2="490" stroke="#000" stroke-width="1.5"/>
+  <text x="954.0" y="477" font-size="17.5" font-weight="bold" text-anchor="middle">Опубликован на портале (Published)</text>
+  <text x="780" y="515" font-size="16">entry / включить обзор в открытый каталог</text>
+  <text x="780" y="539" font-size="16">do / поиск и выдача пакета публикации</text>
+  <line x1="895" y1="284" x2="895" y2="450" stroke="#000" stroke-width="1.8" marker-end="url(#open-arrow)"/>
+  <text x="910" y="364" font-size="15.8">записьПодтверждена</text>
+  <text x="910" y="385" font-size="15.8">[текст и оба снимка записаны]</text>
+  <text x="910" y="406" font-size="15.8">/ присвоить publicationId</text>
+  <rect x="214" y="452" width="342" height="128" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
+  <line x1="214" y1="490" x2="556" y2="490" stroke="#000" stroke-width="1.5"/>
+  <text x="385.0" y="477" font-size="17.5" font-weight="bold" text-anchor="middle">Сохранён локально (SavedOffline)</text>
+  <text x="229" y="515" font-size="16">entry / записать объект, текст и 2 снимка</text>
+  <text x="229" y="539" font-size="16">do / чтение копии в C++ клиенте без сети</text>
+  <line x1="765" y1="524" x2="558" y2="524" stroke="#000" stroke-width="1.8" marker-end="url(#open-arrow)"/>
+  <text x="661" y="474" font-size="15.8" text-anchor="middle">сохранитьКопию()</text>
+  <text x="661" y="494" font-size="15.8" text-anchor="middle">[пакет целостен]</text>
+  <text x="661" y="514" font-size="15.8" text-anchor="middle">/ записать на диск</text>
+  <circle cx="385" cy="684" r="13.5" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
+  <circle cx="385" cy="684" r="8.3" fill="#000000"/>
+  <line x1="385" y1="580" x2="385" y2="668.5" stroke="#000" stroke-width="1.8" marker-end="url(#open-arrow)"/>
+  <text x="401" y="632" font-size="15.8">удалитьЛокальнуюКопию()</text>
+  <polyline points="214,252 118,252 118,684 369.5,684" fill="none" stroke="#000" stroke-width="1.8" marker-end="url(#open-arrow)"/>
+  <text x="134" y="672" font-size="15.8">удалитьЧерновик()</text>
+</svg>

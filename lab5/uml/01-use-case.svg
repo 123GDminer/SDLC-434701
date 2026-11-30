@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1185" height="860" viewBox="0 0 1185 860">
+  <rect x="0" y="0" width="1185" height="860" fill="#ffffff"/>
+
+  <defs>
+    <style>
+      text { font-family: 'Times New Roman', Times, serif; fill: #000000; }
+      .bold { font-weight: bold; }
+      .italic { font-style: italic; }
+    </style>
+    <marker id="open-arrow" viewBox="0 0 14 12" refX="13" refY="6"
+            markerWidth="10.5" markerHeight="9.5" orient="auto-start-reverse">
+      <path d="M 1.5 1.2 L 13 6 L 1.5 10.8" fill="none" stroke="#000000"
+            stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="solid-arrow" viewBox="0 0 14 11" refX="13.2" refY="5.5"
+            markerWidth="10.5" markerHeight="8.8" orient="auto">
+      <polygon points="1,1 13.2,5.5 1,10" fill="#000000" stroke="#000000" stroke-width="1.1"/>
+    </marker>
+  </defs>
+
+  <rect x="228" y="22" width="725" height="816" fill="#ffffff" stroke="#000" stroke-width="2.0"/>
+  <text x="590.5" y="54" font-size="20" font-weight="bold" text-anchor="middle">Система «Электронный путеводитель»</text>
+  <circle cx="88" cy="265" r="13" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
+  <line x1="88" y1="278" x2="88" y2="310" stroke="#000" stroke-width="1.9"/>
+  <line x1="66" y1="290" x2="110" y2="290" stroke="#000" stroke-width="1.9"/>
+  <line x1="88" y1="310" x2="70" y2="335" stroke="#000" stroke-width="1.9"/>
+  <line x1="88" y1="310" x2="106" y2="335" stroke="#000" stroke-width="1.9"/>
+  <text x="88" y="356" font-size="18" font-weight="bold" text-anchor="middle">Читатель</text>
+  <circle cx="88" cy="635" r="13" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
+  <line x1="88" y1="648" x2="88" y2="680" stroke="#000" stroke-width="1.9"/>
+  <line x1="66" y1="660" x2="110" y2="660" stroke="#000" stroke-width="1.9"/>
+  <line x1="88" y1="680" x2="70" y2="705" stroke="#000" stroke-width="1.9"/>
+  <line x1="88" y1="680" x2="106" y2="705" stroke="#000" stroke-width="1.9"/>
+  <text x="88" y="726" font-size="18" font-weight="bold" text-anchor="middle">Автор</text>
+  <circle cx="1075" cy="528" r="13" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
+  <line x1="1075" y1="541" x2="1075" y2="573" stroke="#000" stroke-width="1.9"/>
+  <line x1="1053" y1="553" x2="1097" y2="553" stroke="#000" stroke-width="1.9"/>
+  <line x1="1075" y1="573" x2="1057" y2="598" stroke="#000" stroke-width="1.9"/>
+  <line x1="1075" y1="573" x2="1093" y2="598" stroke="#000" stroke-width="1.9"/>
+  <text x="1075" y="619" font-size="16" text-anchor="middle">«system»</text>
+  <text x="1075" y="639" font-size="18" font-weight="bold" text-anchor="middle">Открытый портал</text>
+  <text x="1075" y="660" font-size="18" font-weight="bold" text-anchor="middle">отзывов</text>
+  <line x1="88" y1="608" x2="88" y2="395.0" stroke="#000" stroke-width="1.8"/>
+  <polygon points="88,380 79.5,395.0 96.5,395.0" fill="#ffffff" stroke="#000" stroke-width="1.8" stroke-linejoin="miter"/>
+  <ellipse cx="400" cy="108" rx="148" ry="40" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="400.0" y="103.7" font-size="16.8" text-anchor="middle">UC-01. Просмотреть</text>
+  <text x="400.0" y="123.7" font-size="16.8" text-anchor="middle">каталог страны</text>
+  <ellipse cx="780" cy="108" rx="148" ry="40" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="780.0" y="103.7" font-size="16.8" text-anchor="middle">UC-02. Отобрать маршруты</text>
+  <text x="780.0" y="123.7" font-size="16.8" text-anchor="middle">по времени</text>
+  <ellipse cx="400" cy="218" rx="148" ry="40" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="400.0" y="213.7" font-size="16.8" text-anchor="middle">UC-03. Открыть карточку</text>
+  <text x="400.0" y="233.7" font-size="16.8" text-anchor="middle">маршрута</text>
+  <ellipse cx="780" cy="218" rx="148" ry="40" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="780.0" y="213.7" font-size="16.8" text-anchor="middle">UC-04. Показать упорядоченные</text>
+  <text x="780.0" y="233.7" font-size="16.8" text-anchor="middle">остановки</text>
+  <ellipse cx="400" cy="328" rx="148" ry="40" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="400.0" y="323.7" font-size="16.8" text-anchor="middle">UC-09. Прочитать копию</text>
+  <text x="400.0" y="343.7" font-size="16.8" text-anchor="middle">отзыва без сети</text>
+  <ellipse cx="760" cy="480" rx="148" ry="40" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="760.0" y="475.7" font-size="16.8" text-anchor="middle">UC-08. Сохранить выбранный</text>
+  <text x="760.0" y="495.7" font-size="16.8" text-anchor="middle">отзыв с портала</text>
+  <ellipse cx="400" cy="574" rx="148" ry="40" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="400.0" y="569.7" font-size="16.8" text-anchor="middle">UC-06. Проверить целостность</text>
+  <text x="400.0" y="589.7" font-size="16.8" text-anchor="middle">текста и вложений</text>
+  <ellipse cx="760" cy="664" rx="148" ry="40" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="760.0" y="659.7" font-size="16.8" text-anchor="middle">UC-05. Опубликовать отзыв</text>
+  <text x="760.0" y="679.7" font-size="16.8" text-anchor="middle">о месте или маршруте</text>
+  <ellipse cx="760" cy="782" rx="148" ry="40" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="760.0" y="777.7" font-size="16.8" text-anchor="middle">UC-07. Прикрепить две</text>
+  <text x="760.0" y="797.7" font-size="16.8" text-anchor="middle">фотографии</text>
+  <line x1="124.0" y1="266.0" x2="250.0" y2="108.0" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <line x1="126.0" y1="286.0" x2="250.0" y2="218.0" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <line x1="126.0" y1="306.0" x2="250.0" y2="328.0" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <line x1="126.0" y1="336.0" x2="643.5" y2="453.5" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <line x1="126.0" y1="664.0" x2="610.0" y2="664.0" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <line x1="908.0" y1="480.0" x2="1030.0" y2="542.0" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <line x1="908.0" y1="664.0" x2="1030.0" y2="582.0" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <line x1="632.0" y1="108.0" x2="550.0" y2="108.0" stroke="#000" stroke-width="1.6" stroke-dasharray="8,5" marker-end="url(#open-arrow)"/>
+  <rect x="555.7" y="84.0" width="70.6" height="18.0" fill="#ffffff"/>
+  <text x="591.0" y="98.4" font-size="16.0" text-anchor="middle">«extend»</text>
+  <line x1="548.0" y1="218.0" x2="630.0" y2="218.0" stroke="#000" stroke-width="1.6" stroke-dasharray="8,5" marker-end="url(#open-arrow)"/>
+  <rect x="549.6" y="194.0" width="78.9" height="18.0" fill="#ffffff"/>
+  <text x="589.0" y="208.4" font-size="16.0" text-anchor="middle">«include»</text>
+  <line x1="760.0" y1="742.0" x2="760.0" y2="706.0" stroke="#000" stroke-width="1.6" stroke-dasharray="8,5" marker-end="url(#open-arrow)"/>
+  <rect x="774.7" y="715.0" width="70.6" height="18.0" fill="#ffffff"/>
+  <text x="810.0" y="729.4" font-size="16.0" text-anchor="middle">«extend»</text>
+  <line x1="653.6" y1="507.8" x2="509.7" y2="545.4" stroke="#000" stroke-width="1.6" stroke-dasharray="8,5" marker-end="url(#open-arrow)"/>
+  <rect x="526.2" y="496.6" width="78.9" height="18.0" fill="#ffffff"/>
+  <text x="565.6" y="511.0" font-size="16.0" text-anchor="middle">«include»</text>
+  <line x1="651.4" y1="636.8" x2="511.9" y2="602.0" stroke="#000" stroke-width="1.6" stroke-dasharray="8,5" marker-end="url(#open-arrow)"/>
+  <rect x="558.2" y="590.4" width="78.9" height="18.0" fill="#ffffff"/>
+  <text x="597.6" y="604.8" font-size="16.0" text-anchor="middle">«include»</text>
+</svg>

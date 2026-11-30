@@ -1,0 +1,41 @@
+@startuml
+' Лабораторная работа № 5. Диаграмма состояний (State Machine)
+' Жизненный цикл отзыва (Review) в проекте «Электронный путеводитель»
+skinparam monochrome true
+skinparam shadowing false
+
+[*] --> Draft : / инициализировать(subjectId)
+
+state "Черновик (Draft)" as Draft {
+  Draft : entry / привязать к месту или маршруту
+  Draft : do / ввод текста; выбор до 2 снимков
+  Draft : exit / зафиксировать снимок черновика
+}
+
+Draft --> Draft : изменитьТекстИлиСнимки() / обновить черновик
+Draft --> Validating : опубликовать() [текст заполнен]
+Draft --> [*] : удалитьЧерновик()
+
+state "Проверка и отправка (Validating)" as Validating {
+  Validating : entry / создать пакет StagingPackage
+  Validating : do / проверка контракта и запись снимков 1..2
+  Validating : exit / закрыть сеанс передачи
+}
+
+Validating --> Draft : ошибкаВложения [сбой 2-го снимка или сети] /\nочистить временную запись
+Validating --> Published : записьПодтверждена [текст и оба снимка записаны] /\nприсвоить publicationId
+
+state "Опубликован на портале (Published)" as Published {
+  Published : entry / включить обзор в открытый каталог
+  Published : do / поиск и выдача пакета публикации
+}
+
+Published --> SavedOffline : сохранитьКопию() [пакет целостен] /\nзаписать на диск
+
+state "Сохранён локально (SavedOffline)" as SavedOffline {
+  SavedOffline : entry / записать объект, текст и 2 снимка
+  SavedOffline : do / чтение копии в C++ клиенте без сети
+}
+
+SavedOffline --> [*] : удалитьЛокальнуюКопию()
+@enduml
