@@ -38,4 +38,4 @@
 
 ## Дополнительная информация
 
-[SDD](../sdd/electronic-guide-design.md) · [Согласование V3](https://github.com/123GDminer/SDLC-434701/pull/1#issuecomment-7216639790).
+[SDD](../sdd/electronic-guide-design.md) · [Согласование V3](https://github.com/123GDminer/SDLC-434701/pull/1#issuecomment-7216643087).

@@ -8,4 +8,4 @@
 
 [Переписка двух аккаунтов в pull request № 1](https://github.com/123GDminer/SDLC-434701/pull/1)
 
-[Текст реплик](discussion/github-draft.md) · [Скриншот раунда 1](discussion/github-round-1.jpg) · [Скриншот раунда 2](discussion/github-round-2.jpg).
+[Текст реплик](discussion/github-draft.md) · [Раунд 1 – пересмотр V2](discussion/github-round-1.jpg) · [Раунд 2 – новый запрос и предложение о переносе](discussion/github-round-2-request.jpg) · [Раунд 2 – отказ и согласование V3](discussion/github-round-2.jpg).
