@@ -1,0 +1,68 @@
+@startuml
+' Лабораторная работа № 6. Диаграмма компонентов (Component Diagram)
+' Проект: Электронный путеводитель (Е. А. Юденко, гр. 434701)
+skinparam monochrome true
+skinparam shadowing false
+skinparam componentStyle uml2
+
+component "DesktopGuideClient" <<subsystem>> {
+  portin p_cat_ui
+  portin p_rev_ui
+  portout p_sqlite_req
+  portout p_copy_req
+  portout p_dl_req
+  portout p_pub_req
+
+  component ":GuideWindow" as GW
+  component ":CatalogRepository" as CR
+  component ":SavedReviewManager" as SRM
+  component ":PortalDownloadAgent" as PDA
+  component ":PhotoValidator" as PV
+  component ":ReviewEditor" as RE
+
+  p_cat_ui --> GW
+  p_rev_ui --> RE
+  GW -(0- CR : ICatalogRead
+  GW -(0- SRM : IOfflineRead
+  GW ..> RE : <<use>>
+  PV -0)- RE : IAttachmentValidator
+  PDA ..> SRM : <<use>>
+
+  CR --> p_sqlite_req
+  SRM --> p_copy_req
+  PDA --> p_dl_req
+  RE --> p_pub_req
+}
+
+component "LocalStorage" <<subsystem>> {
+  portin p_sqlite_prov
+  portin p_copy_prov
+
+  component ":SqliteEngine" as SE
+  component ":OfflinePackageStore" as OPS
+
+  p_sqlite_prov --> SE
+  p_copy_prov --> OPS
+}
+
+component "ReviewPortalServer" <<subsystem>> {
+  portin p_dl_prov
+  portin p_pub_prov
+
+  component ":PortalCatalogService" as PCS
+  component ":PublicationService" as PS
+  component ":PortalMediaStore" as PMS
+
+  p_dl_prov --> PCS
+  p_pub_prov --> PS
+  PCS -(0- PMS : IMediaRead
+  PS -(0- PMS : IStagingWrite
+}
+
+ICatalogUI - p_cat_ui
+IReviewAuthorUI - p_rev_ui
+p_sqlite_req -(0- p_sqlite_prov : ISqliteCatalog
+p_copy_req -(0- p_copy_prov : ILocalCopyStore
+p_dl_req -(0- p_dl_prov : IPortalDownload
+p_pub_req -(0- p_pub_prov : IPortalPublish
+@enduml

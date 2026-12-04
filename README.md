@@ -8,7 +8,9 @@
 
 ## Документы проекта
 
-- **[Материалы лабораторной № 5: отчёт, 4 диаграммы UML, глоссарий и доп. спецификации](lab5/README.md)**
+- **[Материалы лабораторной № 6: отчёт, 3 статические диаграммы UML 2.5 и обновлённые SDD/ADR](lab6/README.md)**
+  - Диаграммы статической структуры UML 2.5: [классов](lab6/uml/01-class.png), [компонентов](lab6/uml/02-component.png), [развёртывания](lab6/uml/03-deployment.png)
+- **[Материалы лабораторной № 5: отчёт, 4 динамические диаграммы UML, глоссарий и доп. спецификации](lab5/README.md)**
   - [Описание дизайна ПО (SDD)](sdd/electronic-guide-design.md) · [Глоссарий](sdd/glossary.md) · [Дополнительные спецификации](sdd/supplementary-specification.md) · [Потоки событий прецедентов](sdd/use-cases.md)
   - [Архитектурное решение ADR-0001](adr/0001-review-sharing.md)
   - Диаграммы UML 2.5: [прецедентов](lab5/uml/01-use-case.png), [активности](lab5/uml/02-activity.png), [состояний](lab5/uml/03-state-machine.png), [последовательности](lab5/uml/04-sequence.png)

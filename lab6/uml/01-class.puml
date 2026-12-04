@@ -1,0 +1,159 @@
+@startuml
+' Лабораторная работа № 6. Диаграмма классов (Class Diagram)
+' Проект: Электронный путеводитель (Е. А. Юденко, гр. 434701)
+skinparam monochrome true
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam linetype ortho
+
+abstract class CatalogSubject {
+  # id : RecordId
+  # name : wstring
+  # description : wstring
+  --
+  + <<create>> CatalogSubject(id : RecordId, name : wstring)
+  + getId() : RecordId {query}
+  + {abstract} displayTitle() : wstring
+}
+
+class Attraction {
+  + city : wstring
+  --
+  + <<create>> Attraction(id : RecordId, name : wstring, city : wstring)
+  + displayTitle() : wstring
+}
+
+class Route {
+  - stops : vector<RecordId> [1..*]
+  / stopCount : size_t {readOnly}
+  --
+  + <<create>> Route(name : wstring, stops : vector<RecordId>)
+  + displayTitle() : wstring
+}
+
+class Country {
+  + name : wstring
+  + description : wstring
+  --
+  + <<create>> Country(name : wstring, desc : wstring)
+  + findAttraction(id : RecordId) : Attraction* {query}
+  + filterRoutes(maxMinutes : int) : vector<Route> {query}
+}
+
+class CatalogRepository {
+  - databasePath : Path
+  --
+  + <<create>> CatalogRepository(dbPath : Path)
+  + {static} loadCatalog(dbPath : Path) : vector<Country>
+  - verifyIntegrity() : bool
+}
+
+class GuideWindow {
+  - windowHandle : HWND
+  - selectedCountry : size_t = 0
+  --
+  + <<create>> GuideWindow(instance : HINSTANCE)
+  + open(showCommand : int) : bool
+  + displayCountry(index : size_t) : void
+  + showRouteStop(routeIdx : size_t, stopIdx : size_t) : void
+}
+
+interface IAttachmentValidator <<interface>> {
+  + validateFiles(paths : vector<Path>) : bool
+  + checkImageHeader(file : Path) : bool {query}
+  + maxAttachments() : size_t = 2 {query}
+}
+
+class PhotoValidator {
+  - allowedMime : vector<string>
+  - maxFileBytes : size_t = 10485760
+  --
+  + <<create>> PhotoValidator()
+  + validateFiles(paths : vector<Path>) : bool
+  + checkImageHeader(file : Path) : bool {query}
+}
+
+interface IReviewPortalClient <<interface>> {
+  + sendPackage(pkg : StagingPackage) : string
+  + downloadCopy(pubId : string) : Review
+  + rollbackStaging(token : string) : void
+}
+
+class HttpPortalClient {
+  - endpointUrl : string
+  - timeoutMs : int = 3000
+  --
+  + <<create>> HttpPortalClient(url : string)
+  + sendPackage(pkg : StagingPackage) : string
+  + downloadCopy(pubId : string) : Review
+  + rollbackStaging(token : string) : void
+}
+
+class ReviewEditor {
+  - currentSubjectId : RecordId
+  --
+  + <<create>> ReviewEditor(validator : IAttachmentValidator*, portal : IReviewPortalClient*)
+  + publishReview(id : RecordId, text : wstring, photos : vector<Path>) : string
+  + saveDraftOnFailure(reason : wstring) : void
+}
+
+class StagingPackage {
+  + sessionToken : string
+  + subjectId : RecordId
+  + reviewText : wstring
+  --
+  + <<create>> StagingPackage(id : RecordId, text : wstring, photos : vector<Path>)
+  + isComplete() : bool {query}
+}
+
+class Review {
+  - publicationId : string [0..1]
+  - subjectId : RecordId
+  - text : wstring
+  - state : ReviewState = Draft
+  --
+  + <<create>> Review(subjectId : RecordId, text : wstring)
+  + attachPhoto(photo : PhotoAttachment) : bool
+  + markPublished(pubId : string) : void
+}
+
+class PhotoAttachment {
+  - filePath : Path
+  - mimeType : string
+  - sizeBytes : size_t
+  --
+  + <<create>> PhotoAttachment(path : Path, mime : string)
+  + isReadable() : bool {query}
+}
+
+class SavedReviewStore {
+  - storageDir : Path
+  --
+  + <<create>> SavedReviewStore(dir : Path)
+  + saveOfflineCopy(review : Review) : bool
+  + loadSavedReviews() : vector<Review> {query}
+  + removeCopy(pubId : string) : bool
+}
+
+CatalogSubject <|-- Attraction
+CatalogSubject <|-- Route
+Route "0..*" --> "1..*" Attraction : -stops
+Country "1" *-- "0..*" Attraction : -attractions
+Country "1" *-- "0..*" Route : -routes
+CatalogRepository ..> Country : <<use>>
+GuideWindow ..> CatalogRepository : <<use>>
+GuideWindow "1" o-- "0..*" Country : -countries
+GuideWindow "1" --> "0..1" ReviewEditor : -editor
+GuideWindow "1" --> "1" SavedReviewStore : -offlineStore
+
+IAttachmentValidator <|.. PhotoValidator
+IReviewPortalClient <|.. HttpPortalClient
+ReviewEditor "1" --> "1" IAttachmentValidator : -validator
+ReviewEditor "1" --> "1" IReviewPortalClient : -portal
+ReviewEditor "1" o-- "0..1" Review : -draft
+ReviewEditor ..> StagingPackage : <<use>>
+HttpPortalClient ..> StagingPackage : <<use>>
+StagingPackage "0..1" o-- "1" Review : -payload
+Review "1" *-- "0..2" PhotoAttachment : -photos
+SavedReviewStore ..> Review : <<use>>
+@enduml

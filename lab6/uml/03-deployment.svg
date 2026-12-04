@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="940" viewBox="0 0 1480 940">
+  <rect x="0" y="0" width="1480" height="940" fill="#ffffff"/>
+
+  <defs>
+    <style>
+      text { font-family: 'Times New Roman', Times, serif; fill: #000000; }
+      .bold { font-weight: bold; }
+      .italic { font-style: italic; }
+      .bold-italic { font-weight: bold; font-style: italic; }
+      .underline { text-decoration: underline; }
+    </style>
+    <marker id="open-arrow" viewBox="0 0 14 12" refX="13" refY="6"
+            markerWidth="10" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1.5 1.2 L 13 6 L 1.5 10.8" fill="none" stroke="#000000"
+            stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="gen-arrow" viewBox="0 0 16 14" refX="15" refY="7"
+            markerWidth="11.5" markerHeight="10" orient="auto-start-reverse">
+      <polygon points="1.5,1.2 15,7 1.5,12.8" fill="#ffffff" stroke="#000000"
+               stroke-width="1.65" stroke-linejoin="miter"/>
+    </marker>
+  </defs>
+
+  <rect x="14" y="14" width="1452" height="912" fill="none" stroke="#000" stroke-width="1.9"/>
+  <polygon points="14,14 743,14 743,38 731,48 14,48" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <text x="28" y="37" font-size="17.5"><tspan class="bold">deployment</tspan>  Физическое развёртывание системы «Электронный путеводитель»</text>
+  <polygon points="38,86 54.0,72.9 662.0,72.9 646,86" fill="#f6f6f6" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="646,86 662.0,72.9 662.0,880.9 646,894" fill="#ededed" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="38" y="86" width="608" height="808" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
+  <text x="342.0" y="107" font-size="14" text-anchor="middle">«device»</text>
+  <text x="342.0" y="128" font-size="16.5" class="bold" text-anchor="middle">Клиентский ПК туриста</text>
+  <text x="342.0" y="147" font-size="14" text-anchor="middle">ОС Windows 10/11 (x64)</text>
+  <line x1="38" y1="156" x2="646" y2="156" stroke="#000" stroke-width="1.35"/>
+  <polygon points="62,174 72.0,165.8 628.0,165.8 618,174" fill="#f6f6f6" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="618,174 628.0,165.8 628.0,861.8 618,870" fill="#ededed" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="62" y="174" width="556" height="696" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
+  <text x="340.0" y="195" font-size="14" text-anchor="middle">«executionEnvironment»</text>
+  <text x="340.0" y="216" font-size="16.5" class="bold" text-anchor="middle">Среда Win32 API и локальная ФС NTFS</text>
+  <line x1="62" y1="226" x2="618" y2="226" stroke="#000" stroke-width="1.35"/>
+  <rect x="84" y="246" width="512" height="396" fill="#ffffff" stroke="#000" stroke-width="1.65"/>
+  <polygon points="569.3,255.6 579.3,255.6 584.5,260.8 584.5,274.6 569.3,274.6" fill="#ffffff" stroke="#000" stroke-width="1.35"/>
+  <polyline points="579.3,255.6 579.3,260.8 584.5,260.8" fill="none" stroke="#000" stroke-width="1.25"/>
+  <text x="96" y="267" font-size="14"><tspan class="bold">«artifact»</tspan>  <tspan class="bold">ElectronicGuide_Release_V3</tspan></text>
+  <line x1="84" y1="276" x2="596" y2="276" stroke="#000" stroke-width="1.25"/>
+  <rect x="102" y="288" width="476" height="338" fill="#ffffff" stroke="#000" stroke-width="1.65"/>
+  <text x="114" y="309" font-size="14"><tspan class="bold">«folder»</tspan>  <tspan class="bold">Каталог приложения ElectronicGuide/</tspan></text>
+  <line x1="102" y1="318" x2="578" y2="318" stroke="#000" stroke-width="1.25"/>
+  <rect x="118" y="330" width="216" height="76" fill="#ffffff" stroke="#000" stroke-width="1.65"/>
+  <polygon points="307.3,339.6 317.3,339.6 322.5,344.8 322.5,358.6 307.3,358.6" fill="#ffffff" stroke="#000" stroke-width="1.35"/>
+  <polyline points="317.3,339.6 317.3,344.8 322.5,344.8" fill="none" stroke="#000" stroke-width="1.25"/>
+  <text x="215.0" y="351" font-size="13.5" text-anchor="middle">«file»</text>
+  <text x="215.0" y="371" font-size="15" class="bold" text-anchor="middle">catalog.sqlite3</text>
+  <text x="215.0" y="390" font-size="13" text-anchor="middle">(БД стран и маршрутов)</text>
+  <rect x="348" y="330" width="214" height="162" fill="#ffffff" stroke="#000" stroke-width="1.65"/>
+  <text x="360" y="351" font-size="14"><tspan class="bold">«folder»</tspan>  <tspan class="bold">saved_reviews/</tspan></text>
+  <line x1="348" y1="360" x2="562" y2="360" stroke="#000" stroke-width="1.25"/>
+  <rect x="362" y="370" width="186" height="54" fill="#ffffff" stroke="#000" stroke-width="1.65"/>
+  <text x="455.0" y="391" font-size="13.5" text-anchor="middle">«file»</text>
+  <text x="455.0" y="411" font-size="15" class="bold" text-anchor="middle">review_&lt;id&gt;.json</text>
+  <rect x="362" y="430" width="186" height="54" fill="#ffffff" stroke="#000" stroke-width="1.65"/>
+  <text x="455.0" y="451" font-size="13.5" text-anchor="middle">«file»</text>
+  <text x="455.0" y="471" font-size="15" class="bold" text-anchor="middle">photo_1..2.jpg</text>
+  <rect x="118" y="520" width="216" height="88" fill="#ffffff" stroke="#000" stroke-width="1.65"/>
+  <polygon points="307.3,529.6 317.3,529.6 322.5,534.8 322.5,548.6 307.3,548.6" fill="#ffffff" stroke="#000" stroke-width="1.35"/>
+  <polyline points="317.3,529.6 317.3,534.8 322.5,534.8" fill="none" stroke="#000" stroke-width="1.25"/>
+  <text x="215.0" y="541" font-size="13.5" text-anchor="middle">«artifact»</text>
+  <text x="215.0" y="561" font-size="15" class="bold" text-anchor="middle">ElectronicGuide.exe</text>
+  <text x="215.0" y="580" font-size="13" text-anchor="middle">(исполняемый модуль)</text>
+  <rect x="348" y="520" width="214" height="88" fill="#ffffff" stroke="#000" stroke-width="1.65"/>
+  <polygon points="535.3,529.6 545.3,529.6 550.5,534.8 550.5,548.6 535.3,548.6" fill="#ffffff" stroke="#000" stroke-width="1.35"/>
+  <polyline points="545.3,529.6 545.3,534.8 550.5,534.8" fill="none" stroke="#000" stroke-width="1.25"/>
+  <text x="444.0" y="541" font-size="13.5" text-anchor="middle">«library»</text>
+  <text x="444.0" y="561" font-size="15" class="bold" text-anchor="middle">winsqlite3.dll</text>
+  <text x="444.0" y="580" font-size="13" text-anchor="middle">(драйвер БД SQLite)</text>
+  <rect x="86" y="746" width="206" height="74" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <rect x="263.4" y="757.6" width="17.1" height="20.9" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="259.1" y="761.4" width="8.5" height="4.4" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="259.1" y="769.5" width="8.5" height="4.4" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="178.0" y="772" font-size="13.5" text-anchor="middle">«component»</text>
+  <text x="178.0" y="795" font-size="15" class="bold" text-anchor="middle">DesktopGuideClient</text>
+  <rect x="400" y="746" width="200" height="74" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <rect x="571.4" y="757.6" width="17.1" height="20.9" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="567.1" y="761.4" width="8.5" height="4.4" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="567.1" y="769.5" width="8.5" height="4.4" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="489.0" y="772" font-size="13.5" text-anchor="middle">«component»</text>
+  <text x="489.0" y="795" font-size="15" class="bold" text-anchor="middle">LocalCatalogStore</text>
+  <line x1="204" y1="608" x2="204" y2="744" stroke="#000" stroke-width="1.65" stroke-dasharray="8,5" marker-end="url(#open-arrow)"/>
+  <rect x="166.0" y="674.2" width="76.0" height="16.8" fill="#ffffff"/>
+  <text x="204.0" y="686.0" font-size="13.8" text-anchor="middle">«manifest»</text>
+  <line x1="482" y1="608" x2="482" y2="744" stroke="#000" stroke-width="1.65" stroke-dasharray="8,5" marker-end="url(#open-arrow)"/>
+  <rect x="444.0" y="674.2" width="76.0" height="16.8" fill="#ffffff"/>
+  <text x="482.0" y="686.0" font-size="13.8" text-anchor="middle">«manifest»</text>
+  <line x1="292" y1="783" x2="335.5" y2="783" stroke="#000" stroke-width="1.65"/>
+  <path d="M 346.0 772.5 A 10.5 10.5 0 0 0 346.0 793.5" fill="none" stroke="#000" stroke-width="1.7"/>
+  <line x1="352.5" y1="783" x2="400" y2="783" stroke="#000" stroke-width="1.65"/>
+  <circle cx="346.0" cy="783" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="301.1" y="753.2" width="89.8" height="16.8" fill="#ffffff"/>
+  <text x="346.0" y="765.0" font-size="13.8" text-anchor="middle">ICatalogRead</text>
+  <polygon points="828,86 844.0,72.9 1444.0,72.9 1428,86" fill="#f6f6f6" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="1428,86 1444.0,72.9 1444.0,880.9 1428,894" fill="#ededed" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="828" y="86" width="600" height="808" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
+  <text x="1128.0" y="107" font-size="14" text-anchor="middle">«device»</text>
+  <text x="1128.0" y="128" font-size="16.5" class="bold" text-anchor="middle">Сервер открытого портала отзывов</text>
+  <text x="1128.0" y="147" font-size="14" text-anchor="middle">ОС Linux x64</text>
+  <line x1="828" y1="156" x2="1428" y2="156" stroke="#000" stroke-width="1.35"/>
+  <polygon points="852,174 862.0,165.8 1410.0,165.8 1400,174" fill="#f6f6f6" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="1400,174 1410.0,165.8 1410.0,861.8 1400,870" fill="#ededed" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="852" y="174" width="548" height="696" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
+  <text x="1126.0" y="195" font-size="14" text-anchor="middle">«executionEnvironment»</text>
+  <text x="1126.0" y="216" font-size="16.5" class="bold" text-anchor="middle">Среда HTTP-сервиса и хранилища портала</text>
+  <line x1="852" y1="226" x2="1400" y2="226" stroke="#000" stroke-width="1.35"/>
+  <rect x="874" y="246" width="504" height="396" fill="#ffffff" stroke="#000" stroke-width="1.65"/>
+  <polygon points="1351.3,255.6 1361.3,255.6 1366.5,260.8 1366.5,274.6 1351.3,274.6" fill="#ffffff" stroke="#000" stroke-width="1.35"/>
+  <polyline points="1361.3,255.6 1361.3,260.8 1366.5,260.8" fill="none" stroke="#000" stroke-width="1.25"/>
+  <text x="886" y="267" font-size="14"><tspan class="bold">«artifact»</tspan>  <tspan class="bold">review_portal_release.tar</tspan></text>
+  <line x1="874" y1="276" x2="1378" y2="276" stroke="#000" stroke-width="1.25"/>
+  <rect x="892" y="288" width="468" height="338" fill="#ffffff" stroke="#000" stroke-width="1.65"/>
+  <text x="904" y="309" font-size="14"><tspan class="bold">«folder»</tspan>  <tspan class="bold">/srv/review-portal/</tspan></text>
+  <line x1="892" y1="318" x2="1360" y2="318" stroke="#000" stroke-width="1.25"/>
+  <rect x="908" y="330" width="214" height="76" fill="#ffffff" stroke="#000" stroke-width="1.65"/>
+  <polygon points="1095.3,339.6 1105.3,339.6 1110.5,344.8 1110.5,358.6 1095.3,358.6" fill="#ffffff" stroke="#000" stroke-width="1.35"/>
+  <polyline points="1105.3,339.6 1105.3,344.8 1110.5,344.8" fill="none" stroke="#000" stroke-width="1.25"/>
+  <text x="1004.0" y="351" font-size="13.5" text-anchor="middle">«file»</text>
+  <text x="1004.0" y="371" font-size="15" class="bold" text-anchor="middle">portal_reviews.sqlite3</text>
+  <text x="1004.0" y="390" font-size="13" text-anchor="middle">(публичный каталог)</text>
+  <rect x="1136" y="330" width="208" height="162" fill="#ffffff" stroke="#000" stroke-width="1.65"/>
+  <text x="1148" y="351" font-size="14"><tspan class="bold">«folder»</tspan>  <tspan class="bold">media_store/</tspan></text>
+  <line x1="1136" y1="360" x2="1344" y2="360" stroke="#000" stroke-width="1.25"/>
+  <rect x="1150" y="370" width="180" height="54" fill="#ffffff" stroke="#000" stroke-width="1.65"/>
+  <text x="1240.0" y="391" font-size="13.5" text-anchor="middle">«folder»</text>
+  <text x="1240.0" y="411" font-size="15" class="bold" text-anchor="middle">staging_tmp/</text>
+  <rect x="1150" y="430" width="180" height="54" fill="#ffffff" stroke="#000" stroke-width="1.65"/>
+  <text x="1240.0" y="451" font-size="13.5" text-anchor="middle">«folder»</text>
+  <text x="1240.0" y="471" font-size="15" class="bold" text-anchor="middle">published_photos/</text>
+  <rect x="908" y="520" width="214" height="88" fill="#ffffff" stroke="#000" stroke-width="1.65"/>
+  <polygon points="1095.3,529.6 1105.3,529.6 1110.5,534.8 1110.5,548.6 1095.3,548.6" fill="#ffffff" stroke="#000" stroke-width="1.35"/>
+  <polyline points="1105.3,529.6 1105.3,534.8 1110.5,534.8" fill="none" stroke="#000" stroke-width="1.25"/>
+  <text x="1004.0" y="541" font-size="13.5" text-anchor="middle">«artifact»</text>
+  <text x="1004.0" y="561" font-size="15" class="bold" text-anchor="middle">portal_api_service</text>
+  <text x="1004.0" y="580" font-size="13" text-anchor="middle">(контроллер портала)</text>
+  <rect x="1136" y="520" width="208" height="88" fill="#ffffff" stroke="#000" stroke-width="1.65"/>
+  <polygon points="1317.3,529.6 1327.3,529.6 1332.5,534.8 1332.5,548.6 1317.3,548.6" fill="#ffffff" stroke="#000" stroke-width="1.35"/>
+  <polyline points="1327.3,529.6 1327.3,534.8 1332.5,534.8" fill="none" stroke="#000" stroke-width="1.25"/>
+  <text x="1229.0" y="541" font-size="13.5" text-anchor="middle">«library»</text>
+  <text x="1229.0" y="561" font-size="15" class="bold" text-anchor="middle">storage_tx_engine.so</text>
+  <text x="1229.0" y="580" font-size="13" text-anchor="middle">(транзакции снимков)</text>
+  <rect x="874" y="746" width="206" height="74" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <rect x="1051.4" y="757.6" width="17.1" height="20.9" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="1047.1" y="761.4" width="8.5" height="4.4" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="1047.1" y="769.5" width="8.5" height="4.4" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="966.0" y="772" font-size="13.5" text-anchor="middle">«component»</text>
+  <text x="966.0" y="795" font-size="15" class="bold" text-anchor="middle">PortalApiService</text>
+  <rect x="1188" y="746" width="198" height="74" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <rect x="1357.4" y="757.6" width="17.1" height="20.9" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="1353.1" y="761.4" width="8.5" height="4.4" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="1353.1" y="769.5" width="8.5" height="4.4" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="1276.0" y="772" font-size="13.5" text-anchor="middle">«component»</text>
+  <text x="1276.0" y="795" font-size="15" class="bold" text-anchor="middle">PortalStorageEngine</text>
+  <line x1="994" y1="608" x2="994" y2="744" stroke="#000" stroke-width="1.65" stroke-dasharray="8,5" marker-end="url(#open-arrow)"/>
+  <rect x="956.0" y="674.2" width="76.0" height="16.8" fill="#ffffff"/>
+  <text x="994.0" y="686.0" font-size="13.8" text-anchor="middle">«manifest»</text>
+  <line x1="1268" y1="608" x2="1268" y2="744" stroke="#000" stroke-width="1.65" stroke-dasharray="8,5" marker-end="url(#open-arrow)"/>
+  <rect x="1230.0" y="674.2" width="76.0" height="16.8" fill="#ffffff"/>
+  <text x="1268.0" y="686.0" font-size="13.8" text-anchor="middle">«manifest»</text>
+  <line x1="1080" y1="783" x2="1123.5" y2="783" stroke="#000" stroke-width="1.65"/>
+  <path d="M 1134.0 772.5 A 10.5 10.5 0 0 0 1134.0 793.5" fill="none" stroke="#000" stroke-width="1.7"/>
+  <line x1="1140.5" y1="783" x2="1188" y2="783" stroke="#000" stroke-width="1.65"/>
+  <circle cx="1134.0" cy="783" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="1082.2" y="753.2" width="103.6" height="16.8" fill="#ffffff"/>
+  <text x="1134.0" y="765.0" font-size="13.8" text-anchor="middle">IPortalStorage</text>
+  <line x1="662" y1="430" x2="828" y2="430" stroke="#000" stroke-width="2.2"/>
+  <rect x="681.1" y="389.8" width="127.7" height="17.2" fill="#ffffff"/>
+  <text x="745.0" y="402.0" font-size="14.2" text-anchor="middle" class="bold">«HTTPS / TLS 1.3»</text>
+  <rect x="690.9" y="409.5" width="108.2" height="16.5" fill="#ffffff"/>
+  <text x="745.0" y="421.0" font-size="13.5" text-anchor="middle">JSON + JPEG/PNG</text>
+  <rect x="662.7" y="438.2" width="34.6" height="16.8" fill="#ffffff"/>
+  <text x="680.0" y="450.0" font-size="13.8" text-anchor="middle">0..*</text>
+  <rect x="805.0" y="438.2" width="13.9" height="16.8" fill="#ffffff"/>
+  <text x="812.0" y="450.0" font-size="13.8" text-anchor="middle">1</text>
+</svg>

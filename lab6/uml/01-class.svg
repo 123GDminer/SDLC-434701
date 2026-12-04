@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1060" viewBox="0 0 1480 1060">
+  <rect x="0" y="0" width="1480" height="1060" fill="#ffffff"/>
+
+  <defs>
+    <style>
+      text { font-family: 'Times New Roman', Times, serif; fill: #000000; }
+      .bold { font-weight: bold; }
+      .italic { font-style: italic; }
+      .bold-italic { font-weight: bold; font-style: italic; }
+      .underline { text-decoration: underline; }
+    </style>
+    <marker id="open-arrow" viewBox="0 0 14 12" refX="13" refY="6"
+            markerWidth="10" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1.5 1.2 L 13 6 L 1.5 10.8" fill="none" stroke="#000000"
+            stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="gen-arrow" viewBox="0 0 16 14" refX="15" refY="7"
+            markerWidth="11.5" markerHeight="10" orient="auto-start-reverse">
+      <polygon points="1.5,1.2 15,7 1.5,12.8" fill="#ffffff" stroke="#000000"
+               stroke-width="1.65" stroke-linejoin="miter"/>
+    </marker>
+  </defs>
+
+  <rect x="14" y="14" width="1452" height="1032" fill="none" stroke="#000" stroke-width="1.9"/>
+  <polygon points="14,14 665,14 665,38 653,48 14,48" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <text x="28" y="37" font-size="17.5"><tspan class="bold">class</tspan>  Статическая структура системы «Электронный путеводитель»</text>
+  <rect x="155" y="64" width="370" height="177.0" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <text x="340.0" y="81" font-size="13" class="italic" text-anchor="middle">{abstract}</text>
+  <text x="340.0" y="100" font-size="15.5" class="bold-italic" text-anchor="middle">CatalogSubject</text>
+  <line x1="155" y1="108" x2="525" y2="108" stroke="#000" stroke-width="1.35"/>
+  <text x="164" y="124.0" font-size="13.4"># id : RecordId</text>
+  <text x="164" y="142.5" font-size="13.4"># name : wstring</text>
+  <text x="164" y="161.0" font-size="13.4"># description : wstring</text>
+  <line x1="155" y1="173.5" x2="525" y2="173.5" stroke="#000" stroke-width="1.35"/>
+  <text x="164" y="190.0" font-size="13.4">+ «create» CatalogSubject(id: RecordId, name: wstring)</text>
+  <text x="164" y="208.5" font-size="13.4">+ getId() : RecordId {query}</text>
+  <text x="164" y="227.0" font-size="13.4" class="italic">+ displayTitle() : wstring</text>
+  <rect x="34" y="282" width="286" height="109.5" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <text x="177.0" y="304" font-size="15.5" class="bold" text-anchor="middle">Attraction</text>
+  <line x1="34" y1="314" x2="320" y2="314" stroke="#000" stroke-width="1.35"/>
+  <text x="43" y="330.0" font-size="13.4">+ city : wstring</text>
+  <line x1="34" y1="342.5" x2="320" y2="342.5" stroke="#000" stroke-width="1.35"/>
+  <text x="43" y="359.0" font-size="13.4">+ «create» Attraction(id: RecordId, name: wstring)</text>
+  <text x="43" y="377.5" font-size="13.4">+ displayTitle() : wstring</text>
+  <rect x="368" y="282" width="326" height="128.0" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <text x="531.0" y="304" font-size="15.5" class="bold" text-anchor="middle">Route</text>
+  <line x1="368" y1="314" x2="694" y2="314" stroke="#000" stroke-width="1.35"/>
+  <text x="377" y="330.0" font-size="13.4">- stops : vector&lt;RecordId&gt; [1..*]</text>
+  <text x="377" y="348.5" font-size="13.4">/ stopCount : size_t {readOnly}</text>
+  <line x1="368" y1="361.0" x2="694" y2="361.0" stroke="#000" stroke-width="1.35"/>
+  <text x="377" y="377.5" font-size="13.4">+ «create» Route(name: wstring, stops: vector&lt;RecordId&gt;)</text>
+  <text x="377" y="396.0" font-size="13.4">+ displayTitle() : wstring</text>
+  <line x1="340" y1="258" x2="340" y2="243.0" stroke="#000" stroke-width="1.65" marker-end="url(#gen-arrow)"/>
+  <line x1="177" y1="258" x2="531" y2="258" stroke="#000" stroke-width="1.65"/>
+  <line x1="177" y1="282" x2="177" y2="258" stroke="#000" stroke-width="1.65"/>
+  <line x1="531" y1="282" x2="531" y2="258" stroke="#000" stroke-width="1.65"/>
+  <line x1="368" y1="346" x2="322" y2="346" stroke="#000" stroke-width="1.65" marker-end="url(#open-arrow)"/>
+  <rect x="322.9" y="325.6" width="44.2" height="15.4" fill="#ffffff"/>
+  <text x="345.0" y="336.0" font-size="12.4" text-anchor="middle">-stops</text>
+  <rect x="318.3" y="353.8" width="31.4" height="15.2" fill="#ffffff"/>
+  <text x="334.0" y="364.0" font-size="12.2" text-anchor="middle">1..*</text>
+  <rect x="342.3" y="353.8" width="31.4" height="15.2" fill="#ffffff"/>
+  <text x="358.0" y="364.0" font-size="12.2" text-anchor="middle">0..*</text>
+  <rect x="165" y="464" width="365" height="146.5" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <text x="347.5" y="486" font-size="15.5" class="bold" text-anchor="middle">Country</text>
+  <line x1="165" y1="496" x2="530" y2="496" stroke="#000" stroke-width="1.35"/>
+  <text x="174" y="512.0" font-size="13.4">+ name : wstring</text>
+  <text x="174" y="530.5" font-size="13.4">+ description : wstring</text>
+  <line x1="165" y1="543.0" x2="530" y2="543.0" stroke="#000" stroke-width="1.35"/>
+  <text x="174" y="559.5" font-size="13.4">+ «create» Country(name: wstring, desc: wstring)</text>
+  <text x="174" y="578.0" font-size="13.4">+ findAttraction(id: RecordId) : Attraction* {query}</text>
+  <text x="174" y="596.5" font-size="13.4">+ filterRoutes(maxMin: int) : vector&lt;Route&gt; {query}</text>
+  <line x1="228" y1="449.0" x2="228" y2="391.5" stroke="#000" stroke-width="1.65"/>
+  <polygon points="228,464 221.2,456.5 228,449.0 234.8,456.5" fill="#000000" stroke="#000" stroke-width="1.6"/>
+  <rect x="205.0" y="439.0" width="13.5" height="16.0" fill="#ffffff"/>
+  <text x="215.0" y="450.0" font-size="13" text-anchor="end">1</text>
+  <rect x="185.5" y="396.5" width="33.0" height="16.0" fill="#ffffff"/>
+  <text x="215.0" y="407.5" font-size="13" text-anchor="end">0..*</text>
+  <rect x="234.5" y="417.0" width="85.0" height="16.0" fill="#ffffff"/>
+  <text x="238.0" y="428.0" font-size="13" text-anchor="start">-attractions</text>
+  <line x1="466" y1="449.0" x2="466" y2="410.0" stroke="#000" stroke-width="1.65"/>
+  <polygon points="466,464 459.2,456.5 466,449.0 472.8,456.5" fill="#000000" stroke="#000" stroke-width="1.6"/>
+  <rect x="443.0" y="439.0" width="13.5" height="16.0" fill="#ffffff"/>
+  <text x="453.0" y="450.0" font-size="13" text-anchor="end">1</text>
+  <rect x="423.5" y="415.0" width="33.0" height="16.0" fill="#ffffff"/>
+  <text x="453.0" y="426.0" font-size="13" text-anchor="end">0..*</text>
+  <rect x="472.5" y="427.0" width="52.5" height="16.0" fill="#ffffff"/>
+  <text x="476.0" y="438.0" font-size="13" text-anchor="start">-routes</text>
+  <rect x="34" y="668" width="336" height="128.0" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <text x="202.0" y="690" font-size="15.5" class="bold" text-anchor="middle">CatalogRepository</text>
+  <line x1="34" y1="700" x2="370" y2="700" stroke="#000" stroke-width="1.35"/>
+  <text x="43" y="716.0" font-size="13.4">- databasePath : Path</text>
+  <line x1="34" y1="728.5" x2="370" y2="728.5" stroke="#000" stroke-width="1.35"/>
+  <text x="43" y="745.0" font-size="13.4">+ «create» CatalogRepository(dbPath: Path)</text>
+  <text x="43" y="763.5" font-size="13.4" class="underline">+ loadCatalog(dbPath: Path) : vector&lt;Country&gt;</text>
+  <text x="43" y="782.0" font-size="13.4">- verifyIntegrity() : bool</text>
+  <line x1="255" y1="668" x2="255" y2="612.5" stroke="#000" stroke-width="1.6" stroke-dasharray="7,5" marker-end="url(#open-arrow)"/>
+  <rect x="272.0" y="630.8" width="40.0" height="16.2" fill="#ffffff"/>
+  <text x="292.0" y="642.0" font-size="13.2" text-anchor="middle">«use»</text>
+  <rect x="34" y="858" width="488" height="165.0" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <text x="278.0" y="880" font-size="15.5" class="bold" text-anchor="middle">GuideWindow</text>
+  <line x1="34" y1="890" x2="522" y2="890" stroke="#000" stroke-width="1.35"/>
+  <text x="43" y="906.0" font-size="13.4">- windowHandle : HWND</text>
+  <text x="43" y="924.5" font-size="13.4">- selectedCountry : size_t = 0</text>
+  <line x1="34" y1="937.0" x2="522" y2="937.0" stroke="#000" stroke-width="1.35"/>
+  <text x="43" y="953.5" font-size="13.4">+ «create» GuideWindow(instance: HINSTANCE)</text>
+  <text x="43" y="972.0" font-size="13.4">+ open(showCommand: int) : bool</text>
+  <text x="43" y="990.5" font-size="13.4">+ displayCountry(index: size_t) : void</text>
+  <text x="43" y="1009.0" font-size="13.4">+ showRouteStop(routeIdx: size_t, stopIdx: size_t) : void</text>
+  <line x1="195" y1="858" x2="195" y2="798.0" stroke="#000" stroke-width="1.6" stroke-dasharray="7,5" marker-end="url(#open-arrow)"/>
+  <rect x="212.0" y="820.8" width="40.0" height="16.2" fill="#ffffff"/>
+  <text x="232.0" y="832.0" font-size="13.2" text-anchor="middle">«use»</text>
+  <line x1="442" y1="843.0" x2="442" y2="610.5" stroke="#000" stroke-width="1.65"/>
+  <polygon points="442,858 435.2,850.5 442,843.0 448.8,850.5" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <rect x="419.0" y="833.0" width="13.5" height="16.0" fill="#ffffff"/>
+  <text x="429.0" y="844.0" font-size="13" text-anchor="end">1</text>
+  <rect x="399.5" y="616.5" width="33.0" height="16.0" fill="#ffffff"/>
+  <text x="429.0" y="627.5" font-size="13" text-anchor="end">0..*</text>
+  <rect x="448.5" y="724.8" width="73.0" height="16.2" fill="#ffffff"/>
+  <text x="452.0" y="736.0" font-size="13.2" text-anchor="start">-countries</text>
+  <rect x="704" y="64" width="344" height="111.5" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <text x="876.0" y="81" font-size="13.5" text-anchor="middle">«interface»</text>
+  <text x="876.0" y="100" font-size="15.5" class="bold" text-anchor="middle">IAttachmentValidator</text>
+  <line x1="704" y1="108" x2="1048" y2="108" stroke="#000" stroke-width="1.35"/>
+  <text x="713" y="124.5" font-size="13.4">+ validateFiles(paths: vector&lt;Path&gt;) : bool</text>
+  <text x="713" y="143.0" font-size="13.4">+ checkImageHeader(file: Path) : bool {query}</text>
+  <text x="713" y="161.5" font-size="13.4">+ maxAttachments() : size_t = 2 {query}</text>
+  <rect x="1094" y="64" width="352" height="111.5" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <text x="1270.0" y="81" font-size="13.5" text-anchor="middle">«interface»</text>
+  <text x="1270.0" y="100" font-size="15.5" class="bold" text-anchor="middle">IReviewPortalClient</text>
+  <line x1="1094" y1="108" x2="1446" y2="108" stroke="#000" stroke-width="1.35"/>
+  <text x="1103" y="124.5" font-size="13.4">+ sendPackage(pkg: StagingPackage) : string</text>
+  <text x="1103" y="143.0" font-size="13.4">+ downloadCopy(pubId: string) : Review</text>
+  <text x="1103" y="161.5" font-size="13.4">+ rollbackStaging(token: string) : void</text>
+  <rect x="704" y="248" width="288" height="146.5" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <text x="848.0" y="270" font-size="15.5" class="bold" text-anchor="middle">PhotoValidator</text>
+  <line x1="704" y1="280" x2="992" y2="280" stroke="#000" stroke-width="1.35"/>
+  <text x="713" y="296.0" font-size="13.4">- allowedMime : vector&lt;string&gt;</text>
+  <text x="713" y="314.5" font-size="13.4">- maxFileBytes : size_t = 10485760</text>
+  <line x1="704" y1="327.0" x2="992" y2="327.0" stroke="#000" stroke-width="1.35"/>
+  <text x="713" y="343.5" font-size="13.4">+ «create» PhotoValidator()</text>
+  <text x="713" y="362.0" font-size="13.4">+ validateFiles(paths: vector&lt;Path&gt;) : bool</text>
+  <text x="713" y="380.5" font-size="13.4">+ checkImageHeader(file: Path) : bool {query}</text>
+  <rect x="1154" y="248" width="292" height="165.0" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <text x="1300.0" y="270" font-size="15.5" class="bold" text-anchor="middle">HttpPortalClient</text>
+  <line x1="1154" y1="280" x2="1446" y2="280" stroke="#000" stroke-width="1.35"/>
+  <text x="1163" y="296.0" font-size="13.4">- endpointUrl : string</text>
+  <text x="1163" y="314.5" font-size="13.4">- timeoutMs : int = 3000</text>
+  <line x1="1154" y1="327.0" x2="1446" y2="327.0" stroke="#000" stroke-width="1.35"/>
+  <text x="1163" y="343.5" font-size="13.4">+ «create» HttpPortalClient(url: string)</text>
+  <text x="1163" y="362.0" font-size="13.4">+ sendPackage(pkg: StagingPackage) : string</text>
+  <text x="1163" y="380.5" font-size="13.4">+ downloadCopy(pubId: string) : Review</text>
+  <text x="1163" y="399.0" font-size="13.4">+ rollbackStaging(token: string) : void</text>
+  <line x1="842" y1="248" x2="842" y2="177.5" stroke="#000" stroke-width="1.65" stroke-dasharray="8,5" marker-end="url(#gen-arrow)"/>
+  <line x1="1304" y1="248" x2="1304" y2="177.5" stroke="#000" stroke-width="1.65" stroke-dasharray="8,5" marker-end="url(#gen-arrow)"/>
+  <rect x="808" y="458" width="464" height="128.0" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <text x="1040.0" y="480" font-size="15.5" class="bold" text-anchor="middle">ReviewEditor</text>
+  <line x1="808" y1="490" x2="1272" y2="490" stroke="#000" stroke-width="1.35"/>
+  <text x="817" y="506.0" font-size="13.4">- currentSubjectId : RecordId</text>
+  <line x1="808" y1="518.5" x2="1272" y2="518.5" stroke="#000" stroke-width="1.35"/>
+  <text x="817" y="535.0" font-size="13.4">+ «create» ReviewEditor(val: IAttachmentValidator*, api: IReviewPortalClient*)</text>
+  <text x="817" y="553.5" font-size="13.4">+ publishReview(id: RecordId, text: wstring, photos: vector&lt;Path&gt;) : string</text>
+  <text x="817" y="572.0" font-size="13.4">+ saveDraftOnFailure(reason: wstring) : void</text>
+  <line x1="1018" y1="458" x2="1018" y2="177.5" stroke="#000" stroke-width="1.65" marker-end="url(#open-arrow)"/>
+  <rect x="998.1" y="433.2" width="13.4" height="15.8" fill="#ffffff"/>
+  <text x="1008.0" y="444.0" font-size="12.8" text-anchor="end">1</text>
+  <rect x="998.1" y="186.7" width="13.4" height="15.8" fill="#ffffff"/>
+  <text x="1008.0" y="197.5" font-size="12.8" text-anchor="end">1</text>
+  <rect x="1022.5" y="301.0" width="72.0" height="16.0" fill="#ffffff"/>
+  <text x="1026.0" y="312.0" font-size="13.0" text-anchor="start">-validator</text>
+  <line x1="1126" y1="458" x2="1126" y2="177.5" stroke="#000" stroke-width="1.65" marker-end="url(#open-arrow)"/>
+  <rect x="1132.5" y="433.2" width="13.4" height="15.8" fill="#ffffff"/>
+  <text x="1136.0" y="444.0" font-size="12.8" text-anchor="start">1</text>
+  <rect x="1132.5" y="186.7" width="13.4" height="15.8" fill="#ffffff"/>
+  <text x="1136.0" y="197.5" font-size="12.8" text-anchor="start">1</text>
+  <rect x="1069.0" y="337.0" width="52.5" height="16.0" fill="#ffffff"/>
+  <text x="1118.0" y="348.0" font-size="13.0" text-anchor="end">-portal</text>
+  <polyline points="522,882 562,882 562,522 806,522" fill="none" stroke="#000" stroke-width="1.65" marker-end="url(#open-arrow)"/>
+  <rect x="533.3" y="863.2" width="13.4" height="15.8" fill="#ffffff"/>
+  <text x="540.0" y="874.0" font-size="12.8" text-anchor="middle">1</text>
+  <rect x="769.7" y="502.2" width="32.6" height="15.8" fill="#ffffff"/>
+  <text x="786.0" y="513.0" font-size="12.8" text-anchor="middle">0..1</text>
+  <rect x="657.4" y="501.8" width="53.2" height="16.2" fill="#ffffff"/>
+  <text x="684.0" y="513.0" font-size="13.2" text-anchor="middle">-editor</text>
+  <rect x="642" y="650" width="384" height="183.5" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <text x="834.0" y="672" font-size="15.5" class="bold" text-anchor="middle">Review</text>
+  <line x1="642" y1="682" x2="1026" y2="682" stroke="#000" stroke-width="1.35"/>
+  <text x="651" y="698.0" font-size="13.4">- publicationId : string [0..1]</text>
+  <text x="651" y="716.5" font-size="13.4">- subjectId : RecordId</text>
+  <text x="651" y="735.0" font-size="13.4">- text : wstring</text>
+  <text x="651" y="753.5" font-size="13.4">- state : ReviewState = Draft</text>
+  <line x1="642" y1="766.0" x2="1026" y2="766.0" stroke="#000" stroke-width="1.35"/>
+  <text x="651" y="782.5" font-size="13.4">+ «create» Review(subjectId: RecordId, text: wstring)</text>
+  <text x="651" y="801.0" font-size="13.4">+ attachPhoto(photo: PhotoAttachment) : bool</text>
+  <text x="651" y="819.5" font-size="13.4">+ markPublished(pubId: string) : void</text>
+  <rect x="1104" y="658" width="342" height="146.5" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <text x="1275.0" y="680" font-size="15.5" class="bold" text-anchor="middle">StagingPackage</text>
+  <line x1="1104" y1="690" x2="1446" y2="690" stroke="#000" stroke-width="1.35"/>
+  <text x="1113" y="706.0" font-size="13.4">+ sessionToken : string</text>
+  <text x="1113" y="724.5" font-size="13.4">+ subjectId : RecordId</text>
+  <text x="1113" y="743.0" font-size="13.4">+ reviewText : wstring</text>
+  <line x1="1104" y1="755.5" x2="1446" y2="755.5" stroke="#000" stroke-width="1.35"/>
+  <text x="1113" y="772.0" font-size="13.4">+ «create» StagingPackage(id: RecordId, text: wstring)</text>
+  <text x="1113" y="790.5" font-size="13.4">+ isComplete() : bool {query}</text>
+  <line x1="928" y1="601.0" x2="928" y2="650" stroke="#000" stroke-width="1.65"/>
+  <polygon points="928,586.0 921.2,593.5 928,601.0 934.8,593.5" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <rect x="905.1" y="591.2" width="13.4" height="15.8" fill="#ffffff"/>
+  <text x="915.0" y="602.0" font-size="12.8" text-anchor="end">1</text>
+  <rect x="885.9" y="631.2" width="32.6" height="15.8" fill="#ffffff"/>
+  <text x="915.0" y="642.0" font-size="12.8" text-anchor="end">0..1</text>
+  <rect x="934.5" y="611.0" width="46.0" height="16.0" fill="#ffffff"/>
+  <text x="938.0" y="622.0" font-size="13.0" text-anchor="start">-draft</text>
+  <line x1="1182" y1="586.0" x2="1182" y2="656" stroke="#000" stroke-width="1.6" stroke-dasharray="7,5" marker-end="url(#open-arrow)"/>
+  <rect x="1198.0" y="614.8" width="40.0" height="16.2" fill="#ffffff"/>
+  <text x="1218.0" y="626.0" font-size="13.2" text-anchor="middle">«use»</text>
+  <line x1="1368" y1="413.0" x2="1368" y2="656" stroke="#000" stroke-width="1.6" stroke-dasharray="7,5" marker-end="url(#open-arrow)"/>
+  <rect x="1384.0" y="523.8" width="40.0" height="16.2" fill="#ffffff"/>
+  <text x="1404.0" y="535.0" font-size="13.2" text-anchor="middle">«use»</text>
+  <line x1="1089.0" y1="735" x2="1026" y2="735" stroke="#000" stroke-width="1.65"/>
+  <polygon points="1104,735 1096.5,728.2 1089.0,735 1096.5,741.8" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <rect x="1036.3" y="714.4" width="57.4" height="15.6" fill="#ffffff"/>
+  <text x="1065.0" y="725.0" font-size="12.6" text-anchor="middle">-payload</text>
+  <rect x="1067.9" y="741.4" width="32.2" height="15.6" fill="#ffffff"/>
+  <text x="1084.0" y="752.0" font-size="12.6" text-anchor="middle">0..1</text>
+  <rect x="1035.3" y="741.4" width="13.3" height="15.6" fill="#ffffff"/>
+  <text x="1042.0" y="752.0" font-size="12.6" text-anchor="middle">1</text>
+  <rect x="594" y="876" width="360" height="146.5" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <text x="774.0" y="898" font-size="15.5" class="bold" text-anchor="middle">SavedReviewStore</text>
+  <line x1="594" y1="908" x2="954" y2="908" stroke="#000" stroke-width="1.35"/>
+  <text x="603" y="924.0" font-size="13.4">- storageDir : Path</text>
+  <line x1="594" y1="936.5" x2="954" y2="936.5" stroke="#000" stroke-width="1.35"/>
+  <text x="603" y="953.0" font-size="13.4">+ «create» SavedReviewStore(dir: Path)</text>
+  <text x="603" y="971.5" font-size="13.4">+ saveOfflineCopy(review: Review) : bool</text>
+  <text x="603" y="990.0" font-size="13.4">+ loadSavedReviews() : vector&lt;Review&gt; {query}</text>
+  <text x="603" y="1008.5" font-size="13.4">+ removeCopy(pubId: string) : bool</text>
+  <rect x="1084" y="876" width="362" height="146.5" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <text x="1265.0" y="898" font-size="15.5" class="bold" text-anchor="middle">PhotoAttachment</text>
+  <line x1="1084" y1="908" x2="1446" y2="908" stroke="#000" stroke-width="1.35"/>
+  <text x="1093" y="924.0" font-size="13.4">- filePath : Path</text>
+  <text x="1093" y="942.5" font-size="13.4">- mimeType : string</text>
+  <text x="1093" y="961.0" font-size="13.4">- sizeBytes : size_t</text>
+  <line x1="1084" y1="973.5" x2="1446" y2="973.5" stroke="#000" stroke-width="1.35"/>
+  <text x="1093" y="990.0" font-size="13.4">+ «create» PhotoAttachment(path: Path, mime: string)</text>
+  <text x="1093" y="1008.5" font-size="13.4">+ isReadable() : bool {query}</text>
+  <line x1="522" y1="952" x2="592" y2="952" stroke="#000" stroke-width="1.65" marker-end="url(#open-arrow)"/>
+  <rect x="512.5" y="930.4" width="88.9" height="15.6" fill="#ffffff"/>
+  <text x="557.0" y="941.0" font-size="12.6" text-anchor="middle">-offlineStore</text>
+  <rect x="528.3" y="958.2" width="13.4" height="15.8" fill="#ffffff"/>
+  <text x="535.0" y="969.0" font-size="12.8" text-anchor="middle">1</text>
+  <rect x="573.3" y="958.2" width="13.4" height="15.8" fill="#ffffff"/>
+  <text x="580.0" y="969.0" font-size="12.8" text-anchor="middle">1</text>
+  <line x1="780" y1="876" x2="780" y2="835.5" stroke="#000" stroke-width="1.6" stroke-dasharray="7,5" marker-end="url(#open-arrow)"/>
+  <rect x="796.2" y="847.0" width="39.5" height="16.0" fill="#ffffff"/>
+  <text x="816.0" y="858.0" font-size="13.0" text-anchor="middle">«use»</text>
+  <polygon points="992,833.5 985.2,841.0 992,848.5 998.8,841.0" fill="#000000" stroke="#000" stroke-width="1.6"/>
+  <polyline points="992,848.5 992,948 1084,948" fill="none" stroke="#000" stroke-width="1.65"/>
+  <rect x="968.1" y="840.7" width="13.4" height="15.8" fill="#ffffff"/>
+  <text x="978.0" y="851.5" font-size="12.8" text-anchor="end">1</text>
+  <rect x="1045.7" y="927.2" width="32.6" height="15.8" fill="#ffffff"/>
+  <text x="1062.0" y="938.0" font-size="12.8" text-anchor="middle">0..2</text>
+  <rect x="1009.8" y="954.0" width="52.5" height="16.0" fill="#ffffff"/>
+  <text x="1036.0" y="965.0" font-size="13.0" text-anchor="middle">-photos</text>
+</svg>

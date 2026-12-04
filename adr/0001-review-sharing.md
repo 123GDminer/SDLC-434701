@@ -1,7 +1,7 @@
-# ADR-0001. Открытый портал отзывов, локальные копии и связность динамической модели UML
+# ADR-0001. Открытый портал отзывов, локальные копии и связность динамической и статической моделей UML
 
-- **Статус:** принято в плане `V3` и детализировано поведенческой моделью UML 2.5 (лабораторные работы № 4 и № 5).
-- **Дата обновления:** 2026-11-30
+- **Статус:** принято в плане `V3`, детализировано поведенческой и статической моделями UML 2.5 (лабораторные работы № 4, № 5 и № 6).
+- **Дата обновления:** 2026-12-04
 - **Участники решения:** Е. А. Юденко (архитектор / ведущий разработчик), заказчик учебного сценария (`Alexanderski-star`).
 
 ---
@@ -57,6 +57,35 @@
 | `SYS-F-03`, `SYS-F-05` | `UC-05`, `UC-07` (`«extend»`), `UC-06` (`«include»`) | Параллельный блок `fork/join` и запись на портале | `Draft` → `Validating` → `Published` | `:ReviewEditor` → `:PhotoValidator` → `pkg:StagingPackage` → `:PortalService` |
 | `SYS-NF-02`, `BR-RULE-05` | Поток ошибки `Е2` в `UC-05` | Ветвь `[сбой вложения]` → сохранение черновика | Обратный переход `Validating` → `Draft` по `ошибкаВложения` | Операнд `alt [сбой 2-го снимка]`: `4.5: очиститьВременные()`, `6: сохранитьЧерновик(причина)` |
 | `SYS-F-04`, `BR-RULE-06` | `UC-08` (`«include»` `UC-06`), `UC-09` | Передача пакета с портала, сохранение на диск и чтение без сети | `Published` → `SavedOffline` по `сохранитьКопию() [пакет целостен]` | Пакет автономной локальной копии на диске настольного клиента |
+
+---
+
+## Механизмы построения и связи статической структуры UML (лабораторная работа № 6)
+
+Статическая модель в `SDD V3.2` развивает динамическую модель лабораторной работы № 5, фиксируя объектно-ориентированный каркас кода, модульные границы подсистем и физическое размещение артефактов на узлах выполнения.
+
+### 1. Механизмы построения статических диаграмм
+
+- **Диаграмма классов (`01-class` — уровень логического проектирования):**
+  - Общие атрибуты объектов каталога вынесены в абстрактный суперкласс `CatalogSubject` (`# id`, `# name`, `# description`) с полиморфной операцией `displayTitle()`, что устраняет дублирование между `Attraction` и `Route` и позволяет `Review` ссылаться на любой объект каталога по `subjectId`.
+  - Целостность владения смоделирована различием между **композицией** (`Country *-- Attraction`, `Country *-- Route`, `Review *-- PhotoAttachment` — зависимые объекты не существуют отдельно от владельца) и **агрегацией** (`GuideWindow o-- Country`, `ReviewEditor o-- Review`, `StagingPackage o-- Review` — ссылки на внешне управляемые объекты).
+  - Инверсия зависимостей обеспечена выделением двух интерфейсов `IAttachmentValidator` и `IReviewPortalClient`, реализуемых классами `PhotoValidator` и `HttpPortalClient` (`Interface Realization`). Контроллер `ReviewEditor` работает строго через интерфейсы, поэтому junior-разработчик может независимо реализовать и протестировать проверку двух фотографий (`PHOTO`, 6 ч), не затрагивая код публикации текста и окна Win32.
+  - Операции классов выведены напрямую из сообщений диаграммы последовательности (`publishReview`, `validateFiles`, `sendPackage`, `rollbackStaging`, `saveDraftOnFailure`) и методов существующего C++ прототипа (`CatalogRepository::loadCatalog`, `GuideWindow::displayCountry`, `showRouteStop`), с указанием видимости (`+`/`-`/`#`), конструкторов (`«create»`), статической операции, производного свойства (`/ stopCount {readOnly}`) и неизменяемых запросов (`{query}`).
+- **Диаграмма компонентов (`02-component` — уровень архитектуры подсистем):**
+  - Классы сгруппированы в три слабосвязанные подсистемы (`«subsystem»`) с явным разделом внутренней структуры (`internal structure`): `DesktopGuideClient`, `LocalStorage` и `ReviewPortalServer`.
+  - Все межкомпонентные и межподсистемные контракты оформлены с помощью портов (`□`), делегирующих коннекторов и сборочных коннекторов `ball-and-socket` (`ICatalogRead`, `IOfflineRead`, `IAttachmentValidator`, `ISqliteCatalog`, `ILocalCopyStore`, `IPortalDownload`, `IPortalPublish`, `IMediaRead`, `IStagingWrite`). Это гарантирует локальную работу клиента при отсутствии сети (подсистема `ReviewPortalServer` вызывается только по портам `IPortalDownload` и `IPortalPublish`).
+- **Диаграмма развёртывания (`03-deployment` — уровень физической топологии):**
+  - Логические компоненты воплощаются (`«manifest»`) в конкретные физические артефакты (`ElectronicGuide.exe`, `winsqlite3.dll`, `portal_api_service`, `storage_tx_engine.so`), упакованные в каталоги релиза вместе с файлами баз SQLite (`catalog.sqlite3`, `portal_reviews.sqlite3`) и медиапапками (`saved_reviews/`, `media_store/staging_tmp/`, `media_store/published_photos/`).
+  - Размещение `staging_tmp/` и `published_photos/` внутри серверного узла под управлением `PortalStorageEngine` физически обеспечивает инвариант `SYS-NF-02`: незавершённые снимки изолированы во временной папке и удаляются при откате без попадания в `portal_reviews.sqlite3`.
+
+### 2. Сквозная трассируемость статической и динамической моделей UML
+
+| Подсистема / узел (`Deployment`) | Компонент и интерфейсы (`Component`) | Ключевые классы (`Class`) | Связь с динамической моделью (`ЛР № 5`) |
+|---|---|---|---|
+| `Клиентский ПК` / `ElectronicGuide.exe` | `DesktopGuideClient` (`:GuideWindow`, `:CatalogRepository`, `ICatalogRead`) | `GuideWindow`, `CatalogRepository`, `Country`, `CatalogSubject`, `Attraction`, `Route` | `UC-01`–`UC-04`; ветвь чтения `catalog.sqlite3` в `Activity` |
+| `Клиентский ПК` / `ElectronicGuide.exe` | `DesktopGuideClient` (`:ReviewEditor`, `:PhotoValidator`, `IAttachmentValidator`) | `ReviewEditor`, `IAttachmentValidator`, `PhotoValidator`, `Review`, `PhotoAttachment`, `StagingPackage` | `UC-05`–`UC-07`; блок `fork/join` в `Activity`; состояния `Draft`/`Validating` в `State Machine`; шаги `1–3`, `6–7` в `Sequence` |
+| `Клиентский ПК` / `winsqlite3.dll`, `saved_reviews/` | `LocalStorage` (`:SqliteEngine`, `:OfflinePackageStore`, `:IntegrityGuard`, `ISqliteCatalog`, `ILocalCopyStore`) | `CatalogRepository`, `SavedReviewStore`, `Review`, `PhotoAttachment` | `UC-08`, `UC-09`, `SYS-NF-01`; состояние `SavedOffline` в `State Machine` |
+| `Сервер портала` / `portal_api_service`, `storage_tx_engine.so` | `ReviewPortalServer` (`:PublicationService`, `:PortalCatalogService`, `:PortalMediaStore`, `IPortalPublish`, `IPortalDownload`, `IStagingWrite`) | `IReviewPortalClient`, `HttpPortalClient`, `StagingPackage`, `Review` | Актёр `Открытый портал отзывов` в `Use Case`; дорожка портала в `Activity`; `Published` в `State Machine`; `:PortalService`/`:PortalStorage` и фрагмент `alt` в `Sequence` |
 
 ---
 
