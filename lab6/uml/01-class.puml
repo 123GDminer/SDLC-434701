@@ -19,12 +19,12 @@ abstract class CatalogSubject {
 class Attraction {
   + city : wstring
   --
-  + <<create>> Attraction(id : RecordId, name : wstring, city : wstring)
+  + <<create>> Attraction(id : RecordId, name : wstring)
   + displayTitle() : wstring
 }
 
 class Route {
-  - stops : vector<RecordId> [1..*]
+  - estimatedMinutes : int = 0
   / stopCount : size_t {readOnly}
   --
   + <<create>> Route(name : wstring, stops : vector<RecordId>)
@@ -59,9 +59,11 @@ class GuideWindow {
 }
 
 interface IAttachmentValidator <<interface>> {
+  {static} + MAX_ATTACHMENTS : size_t = 2 {readOnly}
+  --
   + validateFiles(paths : vector<Path>) : bool
   + checkImageHeader(file : Path) : bool {query}
-  + maxAttachments() : size_t = 2 {query}
+  + maxAttachments() : size_t {query}
 }
 
 class PhotoValidator {
@@ -102,7 +104,7 @@ class StagingPackage {
   + subjectId : RecordId
   + reviewText : wstring
   --
-  + <<create>> StagingPackage(id : RecordId, text : wstring, photos : vector<Path>)
+  + <<create>> StagingPackage(id : RecordId, text : wstring)
   + isComplete() : bool {query}
 }
 
@@ -137,7 +139,7 @@ class SavedReviewStore {
 
 CatalogSubject <|-- Attraction
 CatalogSubject <|-- Route
-Route "0..*" --> "1..*" Attraction : -stops
+Route "0..*" --> "1..*" Attraction : -stops {ordered}
 Country "1" *-- "0..*" Attraction : -attractions
 Country "1" *-- "0..*" Route : -routes
 CatalogRepository ..> Country : <<use>>

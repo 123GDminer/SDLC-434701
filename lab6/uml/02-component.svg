@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="940" viewBox="0 0 1460 940">
-  <rect x="0" y="0" width="1460" height="940" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="885" viewBox="0 0 1460 885">
+  <rect x="0" y="0" width="1460" height="885" fill="#ffffff"/>
 
   <defs>
     <style>
@@ -22,220 +22,217 @@
     </marker>
   </defs>
 
-  <rect x="14" y="14" width="1432" height="912" fill="none" stroke="#000" stroke-width="1.9"/>
-  <polygon points="14,14 734,14 734,38 722,48 14,48" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <text x="28" y="37" font-size="17.5"><tspan class="bold">component</tspan>  Компонентная архитектура системы «Электронный путеводитель»</text>
-  <rect x="114" y="70" width="580" height="780" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
-  <line x1="114" y1="116" x2="694" y2="116" stroke="#000" stroke-width="1.45"/>
-  <text x="404.0" y="89" font-size="14" text-anchor="middle">«subsystem»</text>
-  <text x="404.0" y="109" font-size="16.5" class="bold" text-anchor="middle">DesktopGuideClient (Настольный клиент C++)</text>
-  <rect x="660.6" y="82.4" width="18.9" height="23.1" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
-  <rect x="655.9" y="86.6" width="9.5" height="4.8" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <rect x="655.9" y="95.5" width="9.5" height="4.8" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <text x="404.0" y="136" font-size="14" class="italic" text-anchor="middle">internal structure</text>
-  <rect x="154" y="162" width="198" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="324.2" y="172.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
-  <rect x="320.1" y="176.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <rect x="320.1" y="183.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <text x="242.0" y="201.0" font-size="15" class="bold" text-anchor="middle">:GuideWindow</text>
-  <text x="242.0" y="221.0" font-size="13.2" text-anchor="middle">(окно каталога и маршрутов)</text>
-  <rect x="454" y="162" width="198" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="624.2" y="172.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
-  <rect x="620.1" y="176.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <rect x="620.1" y="183.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <text x="542.0" y="201.0" font-size="15" class="bold" text-anchor="middle">:CatalogRepository</text>
-  <text x="542.0" y="221.0" font-size="13.2" text-anchor="middle">(чтение SQLite)</text>
-  <rect x="345.5" y="197.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <rect x="447.5" y="197.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <line x1="358.5" y1="204" x2="392.5" y2="204" stroke="#000" stroke-width="1.65"/>
-  <path d="M 403.0 193.5 A 10.5 10.5 0 0 0 403.0 214.5" fill="none" stroke="#000" stroke-width="1.7"/>
-  <line x1="409.5" y1="204" x2="447.5" y2="204" stroke="#000" stroke-width="1.65"/>
-  <circle cx="403.0" cy="204" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="358.1" y="174.2" width="89.8" height="16.8" fill="#ffffff"/>
-  <text x="403.0" y="186.0" font-size="13.8" text-anchor="middle">ICatalogRead</text>
-  <rect x="107.5" y="197.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <rect x="147.5" y="197.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <line x1="68" y1="204" x2="107.5" y2="204" stroke="#000" stroke-width="1.7"/>
-  <circle cx="61" cy="204" r="6.8" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
-  <rect x="28.0" y="172.2" width="76.0" height="16.8" fill="#ffffff"/>
-  <text x="66.0" y="184.0" font-size="13.8" text-anchor="middle">ICatalogUI</text>
-  <line x1="120.5" y1="204" x2="146" y2="204" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
-  <rect x="454" y="318" width="198" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="624.2" y="328.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
-  <rect x="620.1" y="332.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <rect x="620.1" y="339.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <text x="542.0" y="357.0" font-size="15" class="bold" text-anchor="middle">:SavedReviewManager</text>
-  <text x="542.0" y="377.0" font-size="13.2" text-anchor="middle">(менеджер копий)</text>
-  <rect x="265.5" y="239.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <rect x="447.5" y="353.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <polyline points="272,252.5 272,360 356,360" fill="none" stroke="#000" stroke-width="1.65"/>
-  <line x1="356" y1="360" x2="391.2" y2="360" stroke="#000" stroke-width="1.65"/>
-  <path d="M 401.8 349.5 A 10.5 10.5 0 0 0 401.8 370.5" fill="none" stroke="#000" stroke-width="1.7"/>
-  <line x1="408.2" y1="360" x2="447.5" y2="360" stroke="#000" stroke-width="1.65"/>
-  <circle cx="401.8" cy="360" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="356.9" y="331.2" width="89.8" height="16.8" fill="#ffffff"/>
-  <text x="401.8" y="343.0" font-size="13.8" text-anchor="middle">IOfflineRead</text>
-  <rect x="454" y="548" width="198" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="624.2" y="558.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
-  <rect x="620.1" y="562.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <rect x="620.1" y="569.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <text x="542.0" y="587.0" font-size="15" class="bold" text-anchor="middle">:PortalDownloadAgent</text>
-  <text x="542.0" y="607.0" font-size="13.2" text-anchor="middle">(загрузка обзоров)</text>
-  <line x1="553" y1="548" x2="553" y2="404" stroke="#000" stroke-width="1.6" stroke-dasharray="7,5" marker-end="url(#open-arrow)"/>
-  <rect x="569.8" y="468.6" width="40.5" height="16.4" fill="#ffffff"/>
-  <text x="590.0" y="480.0" font-size="13.4" text-anchor="middle">«use»</text>
-  <rect x="138" y="726" width="192" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="302.2" y="736.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
-  <rect x="298.1" y="740.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <rect x="298.1" y="747.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <text x="223.0" y="765.0" font-size="15" class="bold" text-anchor="middle">:PhotoValidator</text>
-  <text x="223.0" y="785.0" font-size="13.2" text-anchor="middle">(контракт снимков)</text>
-  <rect x="458" y="726" width="194" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="624.2" y="736.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
-  <rect x="620.1" y="740.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <rect x="620.1" y="747.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <text x="544.0" y="765.0" font-size="15" class="bold" text-anchor="middle">:ReviewEditor</text>
-  <text x="544.0" y="785.0" font-size="13.2" text-anchor="middle">(редактор отзыва)</text>
-  <rect x="323.5" y="761.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <rect x="451.5" y="761.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <line x1="336.5" y1="768" x2="387.5" y2="768" stroke="#000" stroke-width="1.65"/>
-  <circle cx="394.0" cy="768" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <path d="M 394.0 757.5 A 10.5 10.5 0 0 1 394.0 778.5" fill="none" stroke="#000" stroke-width="1.7"/>
-  <line x1="404.5" y1="768" x2="451.5" y2="768" stroke="#000" stroke-width="1.65"/>
-  <rect x="321.5" y="782.2" width="145.0" height="16.8" fill="#ffffff"/>
-  <text x="394.0" y="794.0" font-size="13.8" text-anchor="middle">IAttachmentValidator</text>
-  <polyline points="204,246 204,676 502,676 502,724" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="7,5" marker-end="url(#open-arrow)"/>
-  <rect x="271.4" y="654.6" width="161.1" height="16.4" fill="#ffffff"/>
-  <text x="352.0" y="666.0" font-size="13.4" text-anchor="middle">«use» (выбор subjectId)</text>
-  <rect x="546.5" y="843.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <rect x="546.5" y="803.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <line x1="553" y1="896" x2="553" y2="856.5" stroke="#000" stroke-width="1.7"/>
-  <circle cx="553" cy="903" r="6.8" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
-  <rect x="574.8" y="895.2" width="110.5" height="16.8" fill="#ffffff"/>
-  <text x="630.0" y="907.0" font-size="13.8" text-anchor="middle">IReviewAuthorUI</text>
-  <line x1="553" y1="843.5" x2="553" y2="818" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
-  <rect x="884" y="70" width="538" height="356" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
-  <line x1="884" y1="116" x2="1422" y2="116" stroke="#000" stroke-width="1.45"/>
-  <text x="1153.0" y="89" font-size="14" text-anchor="middle">«subsystem»</text>
-  <text x="1153.0" y="109" font-size="16.5" class="bold" text-anchor="middle">LocalStorage (Локальное хранилище ПК)</text>
-  <rect x="1388.6" y="82.4" width="18.9" height="23.1" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
-  <rect x="1383.9" y="86.6" width="9.5" height="4.8" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <rect x="1383.9" y="95.5" width="9.5" height="4.8" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <text x="1153.0" y="136" font-size="14" class="italic" text-anchor="middle">internal structure</text>
-  <rect x="950" y="162" width="238" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="1160.2" y="172.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
-  <rect x="1156.1" y="176.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <rect x="1156.1" y="183.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <text x="1058.0" y="201.0" font-size="15" class="bold" text-anchor="middle">:SqliteEngine</text>
-  <text x="1058.0" y="221.0" font-size="13.2" text-anchor="middle">(catalog.sqlite3 / winsqlite3)</text>
-  <rect x="950" y="318" width="238" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="1160.2" y="328.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
-  <rect x="1156.1" y="332.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <rect x="1156.1" y="339.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <text x="1058.0" y="357.0" font-size="15" class="bold" text-anchor="middle">:OfflinePackageStore</text>
-  <text x="1058.0" y="377.0" font-size="13.2" text-anchor="middle">(каталог saved_reviews/)</text>
-  <rect x="1240" y="240" width="158" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="1370.2" y="250.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
-  <rect x="1366.1" y="254.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <rect x="1366.1" y="261.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <text x="1308.0" y="279.0" font-size="15" class="bold" text-anchor="middle">:IntegrityGuard</text>
-  <text x="1308.0" y="299.0" font-size="13.2" text-anchor="middle">(контроль файлов)</text>
-  <polyline points="1188,204 1319,204 1319,238" fill="none" stroke="#000" stroke-width="1.55" stroke-dasharray="7,5" marker-end="url(#open-arrow)"/>
-  <polyline points="1188,360 1319,360 1319,326" fill="none" stroke="#000" stroke-width="1.55" stroke-dasharray="7,5" marker-end="url(#open-arrow)"/>
-  <rect x="1238.2" y="184.0" width="39.5" height="16.0" fill="#ffffff"/>
-  <text x="1258.0" y="195.0" font-size="13.0" text-anchor="middle">«use»</text>
-  <rect x="1238.2" y="366.0" width="39.5" height="16.0" fill="#ffffff"/>
-  <text x="1258.0" y="377.0" font-size="13.0" text-anchor="middle">«use»</text>
-  <rect x="884" y="452" width="538" height="398" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
-  <line x1="884" y1="498" x2="1422" y2="498" stroke="#000" stroke-width="1.45"/>
-  <text x="1153.0" y="471" font-size="14" text-anchor="middle">«subsystem»</text>
-  <text x="1153.0" y="491" font-size="16.5" class="bold" text-anchor="middle">ReviewPortalServer (Открытый портал отзывов)</text>
-  <rect x="1388.6" y="464.4" width="18.9" height="23.1" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
-  <rect x="1383.9" y="468.6" width="9.5" height="4.8" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <rect x="1383.9" y="477.5" width="9.5" height="4.8" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <text x="1153.0" y="518" font-size="14" class="italic" text-anchor="middle">internal structure</text>
-  <rect x="946" y="548" width="218" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="1136.2" y="558.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
-  <rect x="1132.1" y="562.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <rect x="1132.1" y="569.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <text x="1044.0" y="587.0" font-size="15" class="bold" text-anchor="middle">:PortalCatalogService</text>
-  <text x="1044.0" y="607.0" font-size="13.2" text-anchor="middle">(выдача обзоров)</text>
-  <rect x="946" y="726" width="218" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="1136.2" y="736.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
-  <rect x="1132.1" y="740.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <rect x="1132.1" y="747.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <text x="1044.0" y="765.0" font-size="15" class="bold" text-anchor="middle">:PublicationService</text>
-  <text x="1044.0" y="785.0" font-size="13.2" text-anchor="middle">(транзакция публикации)</text>
-  <rect x="1236" y="635" width="164" height="88" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="1372.2" y="645.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
-  <rect x="1368.1" y="649.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <rect x="1368.1" y="656.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
-  <text x="1307.0" y="676.0" font-size="15" class="bold" text-anchor="middle">:PortalMediaStore</text>
-  <text x="1307.0" y="696.0" font-size="13.2" text-anchor="middle">(БД и снимки 1..2)</text>
-  <rect x="1157.5" y="583.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <rect x="1311.5" y="628.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <polyline points="1318,628.5 1318,590 1265,590" fill="none" stroke="#000" stroke-width="1.65"/>
-  <line x1="1170.5" y1="590" x2="1207.2" y2="590" stroke="#000" stroke-width="1.65"/>
-  <path d="M 1217.8 579.5 A 10.5 10.5 0 0 0 1217.8 600.5" fill="none" stroke="#000" stroke-width="1.7"/>
-  <line x1="1224.2" y1="590" x2="1265" y2="590" stroke="#000" stroke-width="1.65"/>
-  <circle cx="1217.8" cy="590" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="1179.8" y="561.2" width="76.0" height="16.8" fill="#ffffff"/>
-  <text x="1217.8" y="573.0" font-size="13.8" text-anchor="middle">IMediaRead</text>
-  <rect x="1157.5" y="761.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <rect x="1311.5" y="716.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <polyline points="1318,729.5 1318,768 1265,768" fill="none" stroke="#000" stroke-width="1.65"/>
-  <line x1="1170.5" y1="768" x2="1207.2" y2="768" stroke="#000" stroke-width="1.65"/>
-  <path d="M 1217.8 757.5 A 10.5 10.5 0 0 0 1217.8 778.5" fill="none" stroke="#000" stroke-width="1.7"/>
-  <line x1="1224.2" y1="768" x2="1265" y2="768" stroke="#000" stroke-width="1.65"/>
-  <circle cx="1217.8" cy="768" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="1169.4" y="739.2" width="96.7" height="16.8" fill="#ffffff"/>
-  <text x="1217.8" y="751.0" font-size="13.8" text-anchor="middle">IStagingWrite</text>
-  <rect x="645.5" y="197.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <rect x="687.5" y="197.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <line x1="658.5" y1="204" x2="686" y2="204" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
-  <rect x="877.5" y="197.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <line x1="700.5" y1="204" x2="778.5" y2="204" stroke="#000" stroke-width="1.65"/>
-  <path d="M 789.0 193.5 A 10.5 10.5 0 0 0 789.0 214.5" fill="none" stroke="#000" stroke-width="1.7"/>
-  <line x1="795.5" y1="204" x2="877.5" y2="204" stroke="#000" stroke-width="1.65"/>
-  <circle cx="789.0" cy="204" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="737.2" y="174.2" width="103.6" height="16.8" fill="#ffffff"/>
-  <text x="789.0" y="186.0" font-size="13.8" text-anchor="middle">ISqliteCatalog</text>
-  <rect x="943.5" y="197.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <line x1="890.5" y1="204" x2="942" y2="204" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
-  <rect x="645.5" y="353.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <rect x="687.5" y="353.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <line x1="658.5" y1="360" x2="686" y2="360" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
-  <rect x="877.5" y="353.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <line x1="700.5" y1="360" x2="778.5" y2="360" stroke="#000" stroke-width="1.65"/>
-  <path d="M 789.0 349.5 A 10.5 10.5 0 0 0 789.0 370.5" fill="none" stroke="#000" stroke-width="1.7"/>
-  <line x1="795.5" y1="360" x2="877.5" y2="360" stroke="#000" stroke-width="1.65"/>
-  <circle cx="789.0" cy="360" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="733.8" y="330.2" width="110.5" height="16.8" fill="#ffffff"/>
-  <text x="789.0" y="342.0" font-size="13.8" text-anchor="middle">ILocalCopyStore</text>
-  <rect x="943.5" y="353.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <line x1="890.5" y1="360" x2="942" y2="360" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
-  <rect x="645.5" y="583.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <rect x="687.5" y="583.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <line x1="658.5" y1="590" x2="686" y2="590" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
-  <rect x="877.5" y="583.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <line x1="700.5" y1="590" x2="778.5" y2="590" stroke="#000" stroke-width="1.65"/>
-  <path d="M 789.0 579.5 A 10.5 10.5 0 0 0 789.0 600.5" fill="none" stroke="#000" stroke-width="1.7"/>
-  <line x1="795.5" y1="590" x2="877.5" y2="590" stroke="#000" stroke-width="1.65"/>
-  <circle cx="789.0" cy="590" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="733.8" y="560.2" width="110.5" height="16.8" fill="#ffffff"/>
-  <text x="789.0" y="572.0" font-size="13.8" text-anchor="middle">IPortalDownload</text>
-  <rect x="939.5" y="583.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <line x1="890.5" y1="590" x2="938" y2="590" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
-  <rect x="645.5" y="761.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <rect x="687.5" y="761.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <line x1="658.5" y1="768" x2="686" y2="768" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
-  <rect x="877.5" y="761.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <line x1="700.5" y1="768" x2="778.5" y2="768" stroke="#000" stroke-width="1.65"/>
-  <path d="M 789.0 757.5 A 10.5 10.5 0 0 0 789.0 778.5" fill="none" stroke="#000" stroke-width="1.7"/>
-  <line x1="795.5" y1="768" x2="877.5" y2="768" stroke="#000" stroke-width="1.65"/>
-  <circle cx="789.0" cy="768" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
-  <rect x="737.2" y="738.2" width="103.6" height="16.8" fill="#ffffff"/>
-  <text x="789.0" y="750.0" font-size="13.8" text-anchor="middle">IPortalPublish</text>
-  <rect x="939.5" y="761.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
-  <line x1="890.5" y1="768" x2="938" y2="768" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
+  <rect x="114" y="22" width="580" height="780" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
+  <line x1="114" y1="68" x2="694" y2="68" stroke="#000" stroke-width="1.45"/>
+  <text x="404.0" y="41" font-size="14" text-anchor="middle">«subsystem»</text>
+  <text x="404.0" y="61" font-size="16.5" class="bold" text-anchor="middle">DesktopGuideClient (Настольный клиент C++)</text>
+  <rect x="660.6" y="34.4" width="18.9" height="23.1" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="655.9" y="38.6" width="9.5" height="4.8" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="655.9" y="47.5" width="9.5" height="4.8" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="404.0" y="88" font-size="14" class="italic" text-anchor="middle">internal structure</text>
+  <rect x="154" y="114" width="198" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="324.2" y="124.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="320.1" y="128.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="320.1" y="135.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="242.0" y="153.0" font-size="15" class="bold" text-anchor="middle">:GuideWindow</text>
+  <text x="242.0" y="173.0" font-size="13.2" text-anchor="middle">(окно каталога и маршрутов)</text>
+  <rect x="454" y="114" width="198" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="624.2" y="124.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="620.1" y="128.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="620.1" y="135.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="542.0" y="153.0" font-size="15" class="bold" text-anchor="middle">:CatalogRepository</text>
+  <text x="542.0" y="173.0" font-size="13.2" text-anchor="middle">(чтение SQLite)</text>
+  <rect x="345.5" y="149.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <rect x="447.5" y="149.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <line x1="358.5" y1="156" x2="392.5" y2="156" stroke="#000" stroke-width="1.65"/>
+  <path d="M 403.0 145.5 A 10.5 10.5 0 0 0 403.0 166.5" fill="none" stroke="#000" stroke-width="1.7"/>
+  <line x1="409.5" y1="156" x2="447.5" y2="156" stroke="#000" stroke-width="1.65"/>
+  <circle cx="403.0" cy="156" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="358.1" y="126.2" width="89.8" height="16.8" fill="#ffffff"/>
+  <text x="403.0" y="138.0" font-size="13.8" text-anchor="middle">ICatalogRead</text>
+  <rect x="107.5" y="149.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <rect x="147.5" y="149.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <line x1="68" y1="156" x2="107.5" y2="156" stroke="#000" stroke-width="1.7"/>
+  <circle cx="61" cy="156" r="6.8" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <rect x="28.0" y="124.2" width="76.0" height="16.8" fill="#ffffff"/>
+  <text x="66.0" y="136.0" font-size="13.8" text-anchor="middle">ICatalogUI</text>
+  <line x1="120.5" y1="156" x2="146" y2="156" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
+  <rect x="454" y="270" width="198" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="624.2" y="280.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="620.1" y="284.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="620.1" y="291.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="542.0" y="309.0" font-size="15" class="bold" text-anchor="middle">:SavedReviewManager</text>
+  <text x="542.0" y="329.0" font-size="13.2" text-anchor="middle">(менеджер копий)</text>
+  <rect x="265.5" y="191.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <rect x="447.5" y="305.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <polyline points="272,204.5 272,312 356,312" fill="none" stroke="#000" stroke-width="1.65"/>
+  <line x1="356" y1="312" x2="391.2" y2="312" stroke="#000" stroke-width="1.65"/>
+  <path d="M 401.8 301.5 A 10.5 10.5 0 0 0 401.8 322.5" fill="none" stroke="#000" stroke-width="1.7"/>
+  <line x1="408.2" y1="312" x2="447.5" y2="312" stroke="#000" stroke-width="1.65"/>
+  <circle cx="401.8" cy="312" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="356.9" y="283.2" width="89.8" height="16.8" fill="#ffffff"/>
+  <text x="401.8" y="295.0" font-size="13.8" text-anchor="middle">IOfflineRead</text>
+  <rect x="454" y="500" width="198" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="624.2" y="510.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="620.1" y="514.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="620.1" y="521.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="542.0" y="539.0" font-size="15" class="bold" text-anchor="middle">:PortalDownloadAgent</text>
+  <text x="542.0" y="559.0" font-size="13.2" text-anchor="middle">(загрузка обзоров)</text>
+  <line x1="553" y1="500" x2="553" y2="356" stroke="#000" stroke-width="1.6" stroke-dasharray="7,5" marker-end="url(#open-arrow)"/>
+  <rect x="569.8" y="420.6" width="40.5" height="16.4" fill="#ffffff"/>
+  <text x="590.0" y="432.0" font-size="13.4" text-anchor="middle">«use»</text>
+  <rect x="138" y="678" width="192" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="302.2" y="688.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="298.1" y="692.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="298.1" y="699.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="223.0" y="717.0" font-size="15" class="bold" text-anchor="middle">:PhotoValidator</text>
+  <text x="223.0" y="737.0" font-size="13.2" text-anchor="middle">(контракт снимков)</text>
+  <rect x="458" y="678" width="194" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="624.2" y="688.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="620.1" y="692.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="620.1" y="699.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="544.0" y="717.0" font-size="15" class="bold" text-anchor="middle">:ReviewEditor</text>
+  <text x="544.0" y="737.0" font-size="13.2" text-anchor="middle">(редактор отзыва)</text>
+  <rect x="323.5" y="713.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <rect x="451.5" y="713.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <line x1="336.5" y1="720" x2="387.5" y2="720" stroke="#000" stroke-width="1.65"/>
+  <circle cx="394.0" cy="720" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <path d="M 394.0 709.5 A 10.5 10.5 0 0 1 394.0 730.5" fill="none" stroke="#000" stroke-width="1.7"/>
+  <line x1="404.5" y1="720" x2="451.5" y2="720" stroke="#000" stroke-width="1.65"/>
+  <rect x="321.5" y="734.2" width="145.0" height="16.8" fill="#ffffff"/>
+  <text x="394.0" y="746.0" font-size="13.8" text-anchor="middle">IAttachmentValidator</text>
+  <polyline points="204,198 204,628 502,628 502,676" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="7,5" marker-end="url(#open-arrow)"/>
+  <rect x="271.4" y="606.6" width="161.1" height="16.4" fill="#ffffff"/>
+  <text x="352.0" y="618.0" font-size="13.4" text-anchor="middle">«use» (выбор subjectId)</text>
+  <rect x="546.5" y="795.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <rect x="546.5" y="755.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <line x1="553" y1="848" x2="553" y2="808.5" stroke="#000" stroke-width="1.7"/>
+  <circle cx="553" cy="855" r="6.8" fill="#ffffff" stroke="#000" stroke-width="1.75"/>
+  <rect x="574.8" y="847.2" width="110.5" height="16.8" fill="#ffffff"/>
+  <text x="630.0" y="859.0" font-size="13.8" text-anchor="middle">IReviewAuthorUI</text>
+  <line x1="553" y1="795.5" x2="553" y2="770" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
+  <rect x="884" y="22" width="538" height="356" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
+  <line x1="884" y1="68" x2="1422" y2="68" stroke="#000" stroke-width="1.45"/>
+  <text x="1153.0" y="41" font-size="14" text-anchor="middle">«subsystem»</text>
+  <text x="1153.0" y="61" font-size="16.5" class="bold" text-anchor="middle">LocalStorage (Локальное хранилище ПК)</text>
+  <rect x="1388.6" y="34.4" width="18.9" height="23.1" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="1383.9" y="38.6" width="9.5" height="4.8" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="1383.9" y="47.5" width="9.5" height="4.8" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="1153.0" y="88" font-size="14" class="italic" text-anchor="middle">internal structure</text>
+  <rect x="950" y="114" width="238" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="1160.2" y="124.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="1156.1" y="128.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="1156.1" y="135.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="1058.0" y="153.0" font-size="15" class="bold" text-anchor="middle">:SqliteEngine</text>
+  <text x="1058.0" y="173.0" font-size="13.2" text-anchor="middle">(catalog.sqlite3 / winsqlite3)</text>
+  <rect x="950" y="270" width="238" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="1160.2" y="280.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="1156.1" y="284.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="1156.1" y="291.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="1058.0" y="309.0" font-size="15" class="bold" text-anchor="middle">:OfflinePackageStore</text>
+  <text x="1058.0" y="329.0" font-size="13.2" text-anchor="middle">(каталог saved_reviews/)</text>
+  <rect x="1240" y="192" width="158" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="1370.2" y="202.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="1366.1" y="206.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="1366.1" y="213.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="1308.0" y="231.0" font-size="15" class="bold" text-anchor="middle">:IntegrityGuard</text>
+  <text x="1308.0" y="251.0" font-size="13.2" text-anchor="middle">(контроль файлов)</text>
+  <polyline points="1188,156 1319,156 1319,190" fill="none" stroke="#000" stroke-width="1.55" stroke-dasharray="7,5" marker-end="url(#open-arrow)"/>
+  <polyline points="1188,312 1319,312 1319,278" fill="none" stroke="#000" stroke-width="1.55" stroke-dasharray="7,5" marker-end="url(#open-arrow)"/>
+  <rect x="1238.2" y="136.0" width="39.5" height="16.0" fill="#ffffff"/>
+  <text x="1258.0" y="147.0" font-size="13.0" text-anchor="middle">«use»</text>
+  <rect x="1238.2" y="318.0" width="39.5" height="16.0" fill="#ffffff"/>
+  <text x="1258.0" y="329.0" font-size="13.0" text-anchor="middle">«use»</text>
+  <rect x="884" y="404" width="538" height="398" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
+  <line x1="884" y1="450" x2="1422" y2="450" stroke="#000" stroke-width="1.45"/>
+  <text x="1153.0" y="423" font-size="14" text-anchor="middle">«subsystem»</text>
+  <text x="1153.0" y="443" font-size="16.5" class="bold" text-anchor="middle">ReviewPortalServer (Открытый портал отзывов)</text>
+  <rect x="1388.6" y="416.4" width="18.9" height="23.1" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="1383.9" y="420.6" width="9.5" height="4.8" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="1383.9" y="429.5" width="9.5" height="4.8" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="1153.0" y="470" font-size="14" class="italic" text-anchor="middle">internal structure</text>
+  <rect x="946" y="500" width="218" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="1136.2" y="510.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="1132.1" y="514.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="1132.1" y="521.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="1044.0" y="539.0" font-size="15" class="bold" text-anchor="middle">:PortalCatalogService</text>
+  <text x="1044.0" y="559.0" font-size="13.2" text-anchor="middle">(выдача обзоров)</text>
+  <rect x="946" y="678" width="218" height="84" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="1136.2" y="688.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="1132.1" y="692.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="1132.1" y="699.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="1044.0" y="717.0" font-size="15" class="bold" text-anchor="middle">:PublicationService</text>
+  <text x="1044.0" y="737.0" font-size="13.2" text-anchor="middle">(транзакция публикации)</text>
+  <rect x="1236" y="587" width="164" height="88" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="1372.2" y="597.4" width="16.6" height="20.2" fill="#ffffff" stroke="#000" stroke-width="1.4"/>
+  <rect x="1368.1" y="601.0" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <rect x="1368.1" y="608.9" width="8.3" height="4.2" fill="#ffffff" stroke="#000" stroke-width="1.3"/>
+  <text x="1307.0" y="628.0" font-size="15" class="bold" text-anchor="middle">:PortalMediaStore</text>
+  <text x="1307.0" y="648.0" font-size="13.2" text-anchor="middle">(БД и снимки 1..2)</text>
+  <rect x="1157.5" y="535.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <rect x="1311.5" y="580.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <polyline points="1318,580.5 1318,542 1265,542" fill="none" stroke="#000" stroke-width="1.65"/>
+  <line x1="1170.5" y1="542" x2="1207.2" y2="542" stroke="#000" stroke-width="1.65"/>
+  <path d="M 1217.8 531.5 A 10.5 10.5 0 0 0 1217.8 552.5" fill="none" stroke="#000" stroke-width="1.7"/>
+  <line x1="1224.2" y1="542" x2="1265" y2="542" stroke="#000" stroke-width="1.65"/>
+  <circle cx="1217.8" cy="542" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="1179.8" y="513.2" width="76.0" height="16.8" fill="#ffffff"/>
+  <text x="1217.8" y="525.0" font-size="13.8" text-anchor="middle">IMediaRead</text>
+  <rect x="1157.5" y="713.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <rect x="1311.5" y="668.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <polyline points="1318,681.5 1318,720 1265,720" fill="none" stroke="#000" stroke-width="1.65"/>
+  <line x1="1170.5" y1="720" x2="1207.2" y2="720" stroke="#000" stroke-width="1.65"/>
+  <path d="M 1217.8 709.5 A 10.5 10.5 0 0 0 1217.8 730.5" fill="none" stroke="#000" stroke-width="1.7"/>
+  <line x1="1224.2" y1="720" x2="1265" y2="720" stroke="#000" stroke-width="1.65"/>
+  <circle cx="1217.8" cy="720" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="1169.4" y="691.2" width="96.7" height="16.8" fill="#ffffff"/>
+  <text x="1217.8" y="703.0" font-size="13.8" text-anchor="middle">IStagingWrite</text>
+  <rect x="645.5" y="149.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <rect x="687.5" y="149.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <line x1="658.5" y1="156" x2="686" y2="156" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
+  <rect x="877.5" y="149.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <line x1="700.5" y1="156" x2="778.5" y2="156" stroke="#000" stroke-width="1.65"/>
+  <path d="M 789.0 145.5 A 10.5 10.5 0 0 0 789.0 166.5" fill="none" stroke="#000" stroke-width="1.7"/>
+  <line x1="795.5" y1="156" x2="877.5" y2="156" stroke="#000" stroke-width="1.65"/>
+  <circle cx="789.0" cy="156" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="737.2" y="126.2" width="103.6" height="16.8" fill="#ffffff"/>
+  <text x="789.0" y="138.0" font-size="13.8" text-anchor="middle">ISqliteCatalog</text>
+  <rect x="943.5" y="149.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <line x1="890.5" y1="156" x2="942" y2="156" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
+  <rect x="645.5" y="305.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <rect x="687.5" y="305.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <line x1="658.5" y1="312" x2="686" y2="312" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
+  <rect x="877.5" y="305.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <line x1="700.5" y1="312" x2="778.5" y2="312" stroke="#000" stroke-width="1.65"/>
+  <path d="M 789.0 301.5 A 10.5 10.5 0 0 0 789.0 322.5" fill="none" stroke="#000" stroke-width="1.7"/>
+  <line x1="795.5" y1="312" x2="877.5" y2="312" stroke="#000" stroke-width="1.65"/>
+  <circle cx="789.0" cy="312" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="733.8" y="282.2" width="110.5" height="16.8" fill="#ffffff"/>
+  <text x="789.0" y="294.0" font-size="13.8" text-anchor="middle">ILocalCopyStore</text>
+  <rect x="943.5" y="305.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <line x1="890.5" y1="312" x2="942" y2="312" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
+  <rect x="645.5" y="535.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <rect x="687.5" y="535.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <line x1="658.5" y1="542" x2="686" y2="542" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
+  <rect x="877.5" y="535.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <line x1="700.5" y1="542" x2="778.5" y2="542" stroke="#000" stroke-width="1.65"/>
+  <path d="M 789.0 531.5 A 10.5 10.5 0 0 0 789.0 552.5" fill="none" stroke="#000" stroke-width="1.7"/>
+  <line x1="795.5" y1="542" x2="877.5" y2="542" stroke="#000" stroke-width="1.65"/>
+  <circle cx="789.0" cy="542" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="733.8" y="512.2" width="110.5" height="16.8" fill="#ffffff"/>
+  <text x="789.0" y="524.0" font-size="13.8" text-anchor="middle">IPortalDownload</text>
+  <rect x="939.5" y="535.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <line x1="890.5" y1="542" x2="938" y2="542" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
+  <rect x="645.5" y="713.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <rect x="687.5" y="713.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <line x1="658.5" y1="720" x2="686" y2="720" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
+  <rect x="877.5" y="713.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <line x1="700.5" y1="720" x2="778.5" y2="720" stroke="#000" stroke-width="1.65"/>
+  <path d="M 789.0 709.5 A 10.5 10.5 0 0 0 789.0 730.5" fill="none" stroke="#000" stroke-width="1.7"/>
+  <line x1="795.5" y1="720" x2="877.5" y2="720" stroke="#000" stroke-width="1.65"/>
+  <circle cx="789.0" cy="720" r="6.5" fill="#ffffff" stroke="#000" stroke-width="1.7"/>
+  <rect x="737.2" y="690.2" width="103.6" height="16.8" fill="#ffffff"/>
+  <text x="789.0" y="702.0" font-size="13.8" text-anchor="middle">IPortalPublish</text>
+  <rect x="939.5" y="713.5" width="13.0" height="13.0" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+  <line x1="890.5" y1="720" x2="938" y2="720" stroke="#000" stroke-width="1.6" marker-end="url(#open-arrow)"/>
 </svg>

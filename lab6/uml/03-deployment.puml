@@ -6,40 +6,47 @@ skinparam shadowing false
 
 node "Клиентский ПК туриста\n(ОС Windows 10/11 x64)" <<device>> as ClientPC {
   node "Среда Win32 / ФС NTFS" <<executionEnvironment>> {
-    artifact "ElectronicGuide_V3" <<folder>> {
-      file "catalog.sqlite3" as DbFile
-      folder "saved_reviews" {
-        file "review_pubId.json" as RevJson
-        file "photo_1..2.jpg" as RevPhotos
+    artifact "ElectronicGuide_Release_V3" <<artifact>> {
+      folder "ElectronicGuide/" {
+        file "catalog.sqlite3" as DbFile
+        folder "saved_reviews/" {
+          file "review_<id>.json" as RevJson
+          file "photo_1..2.jpg" as RevPhotos
+        }
+        artifact "ElectronicGuide.exe" as ExeArt
+        artifact "winsqlite3.dll" <<library>> as SqlDll
       }
-      artifact "ElectronicGuide.exe" as ExeArt
-      artifact "winsqlite3.dll" <<library>> as SqlDll
     }
-    component "DesktopGuideClient" as CmpClient
-    component "LocalCatalogStore" as CmpStore
-    ExeArt ..> CmpClient : <<manifest>>
-    SqlDll ..> CmpStore : <<manifest>>
-    CmpClient -(0- CmpStore : ICatalogRead
   }
 }
 
+component "DesktopGuideClient" <<component>> as CmpClient
+component "LocalCatalogStore" <<component>> as CmpStore
+ExeArt ..> CmpClient : <<manifest>>
+SqlDll ..> CmpStore : <<manifest>>
+CmpClient -(0- CmpStore : ICatalogRead
+
 node "Сервер открытого портала отзывов\n(ОС Linux x64)" <<device>> as PortalNode {
-  node "Среда HTTP-сервиса портала" <<executionEnvironment>> {
+  node "Среда HTTP-сервиса и хранилища портала" <<executionEnvironment>> {
     artifact "review_portal_release.tar" <<artifact>> {
-      folder "/srv/review-portal" {
+      folder "/srv/review-portal/" {
         file "portal_reviews.sqlite3" as PortalDb
-        folder "media_store (staging & pub)" as MediaDir
+        folder "media_store/" {
+          folder "staging_tmp/" as StageDir
+          folder "published_photos/" as PubPhotos
+        }
         artifact "portal_api_service" as ApiArt
         artifact "storage_tx_engine.so" <<library>> as TxArt
       }
     }
-    component "PortalApiService" as CmpApi
-    component "PortalStorageEngine" as CmpTx
-    ApiArt ..> CmpApi : <<manifest>>
-    TxArt ..> CmpTx : <<manifest>>
-    CmpApi -(0- CmpTx : IPortalStorage
   }
 }
+
+component "PortalApiService" <<component>> as CmpApi
+component "PortalStorageEngine" <<component>> as CmpTx
+ApiArt ..> CmpApi : <<manifest>>
+TxArt ..> CmpTx : <<manifest>>
+CmpApi -(0- CmpTx : IPortalStorage
 
 ClientPC "0..*" -- "1" PortalNode : <<HTTPS / TLS 1.3>>\nJSON + JPEG/PNG
 @enduml

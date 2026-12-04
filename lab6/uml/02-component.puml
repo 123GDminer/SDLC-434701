@@ -40,9 +40,12 @@ component "LocalStorage" <<subsystem>> {
 
   component ":SqliteEngine" as SE
   component ":OfflinePackageStore" as OPS
+  component ":IntegrityGuard" as IG
 
   p_sqlite_prov --> SE
   p_copy_prov --> OPS
+  SE ..> IG : <<use>>
+  OPS ..> IG : <<use>>
 }
 
 component "ReviewPortalServer" <<subsystem>> {
