@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="990" viewBox="0 0 1180 990">
-  <rect x="0" y="0" width="1180" height="990" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1244" height="1062" viewBox="0 0 1244 1062">
+  <rect x="0" y="0" width="1244" height="1062" fill="#ffffff"/>
 
   <defs>
     <style>
@@ -19,91 +19,89 @@
     </marker>
   </defs>
 
-  <rect x="16" y="16" width="370" height="958" fill="none" stroke="#000" stroke-width="1.8"/>
-  <rect x="16" y="16" width="370" height="42" fill="#f4f4f4" stroke="#000" stroke-width="1.8"/>
-  <text x="201.0" y="43" font-size="17.5" font-weight="bold" text-anchor="middle">Турист (Читатель / Автор)</text>
-  <rect x="386" y="16" width="422" height="958" fill="none" stroke="#000" stroke-width="1.8"/>
-  <rect x="386" y="16" width="422" height="42" fill="#f4f4f4" stroke="#000" stroke-width="1.8"/>
-  <text x="597.0" y="43" font-size="17.5" font-weight="bold" text-anchor="middle">Настольный путеводитель (C++)</text>
-  <rect x="808" y="16" width="356" height="958" fill="none" stroke="#000" stroke-width="1.8"/>
-  <rect x="808" y="16" width="356" height="42" fill="#f4f4f4" stroke="#000" stroke-width="1.8"/>
-  <text x="986.0" y="43" font-size="17.5" font-weight="bold" text-anchor="middle">Открытый портал отзывов</text>
-  <circle cx="201.0" cy="92" r="11.5" fill="#000000"/>
-  <rect x="48.0" y="132.0" width="306" height="52" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
-  <text x="201.0" y="163.6" font-size="16.5" text-anchor="middle">Выбрать страну в путеводителе</text>
-  <line x1="201.0" y1="103.5" x2="201.0" y2="130" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <rect x="410.0" y="132.0" width="224" height="52" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
-  <text x="522.0" y="153.9" font-size="16.5" text-anchor="middle">Открыть и проверить</text>
-  <text x="522.0" y="173.4" font-size="16.5" text-anchor="middle">catalog.sqlite3</text>
-  <line x1="354.0" y1="158" x2="408" y2="158" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <polygon points="522,223 545,246 522,269 499,246" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
-  <line x1="522" y1="184" x2="522" y2="221" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <rect x="624.0" y="219.0" width="168" height="54" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
-  <text x="708.0" y="241.9" font-size="16.5" text-anchor="middle">Скрыть списки и</text>
-  <text x="708.0" y="261.4" font-size="16.5" text-anchor="middle">вывести ошибку</text>
-  <line x1="545" y1="246" x2="622" y2="246" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <text x="583.5" y="236" font-size="15.5" text-anchor="middle">[сбой БД]</text>
-  <circle cx="708" cy="326" r="13.5" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
-  <circle cx="708" cy="326" r="8.3" fill="#000000"/>
-  <line x1="708" y1="273" x2="708" y2="310.5" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <rect x="406.0" y="315.0" width="232" height="54" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
-  <text x="522.0" y="337.9" font-size="16.5" text-anchor="middle">Обновить списки мест,</text>
-  <text x="522.0" y="357.4" font-size="16.5" text-anchor="middle">маршрутов и остановок</text>
-  <line x1="522" y1="269" x2="522" y2="313" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <text x="460" y="296.0" font-size="15.5" text-anchor="middle">[БД исправна]</text>
-  <rect x="44.0" y="314.0" width="314" height="56" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
-  <text x="201.0" y="337.9" font-size="16.5" text-anchor="middle">Изучить маршрут, ввести текст</text>
-  <text x="201.0" y="357.4" font-size="16.5" text-anchor="middle">отзыва и выбрать 2 снимка</text>
-  <line x1="406" y1="342" x2="360.0" y2="342" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <polyline points="201.0,370 201.0,402 597.0,402 597.0,434" fill="none" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <rect x="424" y="436" width="346" height="6" fill="#000000"/>
-  <rect x="417.0" y="472.0" width="174" height="54" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
-  <text x="504.0" y="494.9" font-size="16.5" text-anchor="middle">Проверить текст</text>
-  <text x="504.0" y="514.4" font-size="16.5" text-anchor="middle">и объект subjectId</text>
-  <rect x="603.0" y="472.0" width="174" height="54" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
-  <text x="690.0" y="494.9" font-size="16.5" text-anchor="middle">Проверить формат</text>
-  <text x="690.0" y="514.4" font-size="16.5" text-anchor="middle">2 снимков</text>
-  <line x1="504" y1="442" x2="504" y2="470" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <line x1="690" y1="442" x2="690" y2="470" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <rect x="424" y="562" width="346" height="6" fill="#000000"/>
-  <line x1="504" y1="526" x2="504" y2="560" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <line x1="690" y1="526" x2="690" y2="560" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <rect x="829.0" y="580.0" width="314" height="56" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
-  <text x="986.0" y="603.9" font-size="16.5" text-anchor="middle">Записать текст и 2 вложения</text>
-  <text x="986.0" y="623.4" font-size="16.5" text-anchor="middle">во временную область портала</text>
-  <polyline points="597.0,568 597.0,608 827.0,608" fill="none" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <polygon points="986.0,673 1009.0,696 986.0,719 963.0,696" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
-  <line x1="986.0" y1="636" x2="986.0" y2="671" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <rect x="438.0" y="668.0" width="318" height="56" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
-  <text x="597.0" y="691.9" font-size="16.5" text-anchor="middle">Сохранить черновик у автора</text>
-  <text x="597.0" y="711.4" font-size="16.5" text-anchor="middle">и вывести причину сбоя</text>
-  <line x1="963.0" y1="696" x2="758.0" y2="696" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <text x="889.5" y="685" font-size="15.5" text-anchor="middle">[сбой вложения]</text>
-  <rect x="46.0" y="668.0" width="310" height="56" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
-  <text x="201.0" y="691.9" font-size="16.5" text-anchor="middle">Оставить черновик для</text>
-  <text x="201.0" y="711.4" font-size="16.5" text-anchor="middle">повторной отправки</text>
-  <line x1="438.0" y1="696" x2="358.0" y2="696" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <circle cx="201.0" cy="774" r="13.5" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
-  <circle cx="201.0" cy="774" r="8.3" fill="#000000"/>
-  <line x1="201.0" y1="724" x2="201.0" y2="758.5" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <rect x="829.0" y="764.0" width="314" height="56" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
-  <text x="986.0" y="787.9" font-size="16.5" text-anchor="middle">Опубликовать обзор в каталоге</text>
-  <text x="986.0" y="807.4" font-size="16.5" text-anchor="middle">(выдать publicationId)</text>
-  <line x1="986.0" y1="719" x2="986.0" y2="762" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <text x="1060.0" y="745.5" font-size="15.5" text-anchor="middle">[всё записано]</text>
-  <rect x="829.0" y="856.0" width="314" height="56" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
-  <text x="986.0" y="879.9" font-size="16.5" text-anchor="middle">Передать пакет выбранного отзыва</text>
-  <text x="986.0" y="899.4" font-size="16.5" text-anchor="middle">(объект, текст, оба снимка)</text>
-  <line x1="986.0" y1="820" x2="986.0" y2="854" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <rect x="434.0" y="856.0" width="326" height="56" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
-  <text x="597.0" y="879.9" font-size="16.5" text-anchor="middle">Проверить целостность и сохранить</text>
-  <text x="597.0" y="899.4" font-size="16.5" text-anchor="middle">локальную копию на диск</text>
-  <line x1="829.0" y1="884" x2="762.0" y2="884" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <rect x="44.0" y="856.0" width="314" height="56" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
-  <text x="201.0" y="879.9" font-size="16.5" text-anchor="middle">Открыть сохранённый отзыв</text>
-  <text x="201.0" y="899.4" font-size="16.5" text-anchor="middle">со снимками без сети</text>
-  <line x1="434.0" y1="884" x2="360.0" y2="884" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
-  <circle cx="201.0" cy="950" r="13.5" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
-  <circle cx="201.0" cy="950" r="8.3" fill="#000000"/>
-  <line x1="201.0" y1="912" x2="201.0" y2="934.5" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <rect x="16" y="16" width="404" height="1030" fill="none" stroke="#000" stroke-width="1.8"/>
+  <rect x="16" y="16" width="404" height="42" fill="#f4f4f4" stroke="#000" stroke-width="1.8"/>
+  <text x="218.0" y="43" font-size="17.5" font-weight="bold" text-anchor="middle">Турист (Читатель / Автор)</text>
+  <rect x="420" y="16" width="422" height="1030" fill="none" stroke="#000" stroke-width="1.8"/>
+  <rect x="420" y="16" width="422" height="42" fill="#f4f4f4" stroke="#000" stroke-width="1.8"/>
+  <text x="631.0" y="43" font-size="17.5" font-weight="bold" text-anchor="middle">Настольный путеводитель (C++)</text>
+  <rect x="842" y="16" width="386" height="1030" fill="none" stroke="#000" stroke-width="1.8"/>
+  <rect x="842" y="16" width="386" height="42" fill="#f4f4f4" stroke="#000" stroke-width="1.8"/>
+  <text x="1035.0" y="43" font-size="17.5" font-weight="bold" text-anchor="middle">Открытый портал отзывов</text>
+  <circle cx="236.0" cy="92" r="11.5" fill="#000000"/>
+  <rect x="83.0" y="132.0" width="306" height="52" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="236.0" y="163.6" font-size="16.5" text-anchor="middle">Выбрать страну в путеводителе</text>
+  <line x1="236.0" y1="103.5" x2="236.0" y2="130" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <rect x="444.0" y="132.0" width="224" height="52" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="556.0" y="153.9" font-size="16.5" text-anchor="middle">Открыть и проверить</text>
+  <text x="556.0" y="173.4" font-size="16.5" text-anchor="middle">catalog.sqlite3</text>
+  <line x1="389.0" y1="158" x2="442" y2="158" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <polygon points="556,223 579,246 556,269 533,246" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <line x1="556" y1="184" x2="556" y2="221" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <rect x="658.0" y="219.0" width="168" height="54" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="742.0" y="241.9" font-size="16.5" text-anchor="middle">Скрыть списки и</text>
+  <text x="742.0" y="261.4" font-size="16.5" text-anchor="middle">вывести ошибку</text>
+  <line x1="579" y1="246" x2="656" y2="246" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <text x="617.5" y="236" font-size="15.5" text-anchor="middle">[сбой БД]</text>
+  <rect x="440.0" y="315.0" width="232" height="54" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="556.0" y="337.9" font-size="16.5" text-anchor="middle">Обновить списки мест,</text>
+  <text x="556.0" y="357.4" font-size="16.5" text-anchor="middle">маршрутов и остановок</text>
+  <line x1="556" y1="269" x2="556" y2="313" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <text x="494" y="296.0" font-size="15.5" text-anchor="middle">[БД исправна]</text>
+  <rect x="79.0" y="314.0" width="314" height="56" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="236.0" y="337.9" font-size="16.5" text-anchor="middle">Изучить маршрут, ввести текст</text>
+  <text x="236.0" y="357.4" font-size="16.5" text-anchor="middle">отзыва и выбрать 2 снимка</text>
+  <line x1="440" y1="342" x2="395.0" y2="342" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <polyline points="236.0,370 236.0,402 631.0,402 631.0,434" fill="none" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <rect x="458" y="436" width="346" height="6" fill="#000000"/>
+  <rect x="451.0" y="472.0" width="174" height="54" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="538.0" y="494.9" font-size="16.5" text-anchor="middle">Проверить текст</text>
+  <text x="538.0" y="514.4" font-size="16.5" text-anchor="middle">и объект subjectId</text>
+  <rect x="637.0" y="472.0" width="174" height="54" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="724.0" y="494.9" font-size="16.5" text-anchor="middle">Проверить формат</text>
+  <text x="724.0" y="514.4" font-size="16.5" text-anchor="middle">2 снимков</text>
+  <line x1="538" y1="442" x2="538" y2="470" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <line x1="724" y1="442" x2="724" y2="470" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <rect x="458" y="562" width="346" height="6" fill="#000000"/>
+  <line x1="538" y1="526" x2="538" y2="560" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <line x1="724" y1="526" x2="724" y2="560" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <rect x="861.0" y="580.0" width="314" height="56" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="1018.0" y="603.9" font-size="16.5" text-anchor="middle">Записать текст и 2 вложения</text>
+  <text x="1018.0" y="623.4" font-size="16.5" text-anchor="middle">во временную область портала</text>
+  <polyline points="631.0,568 631.0,608 859.0,608" fill="none" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <polygon points="1018.0,673 1041.0,696 1018.0,719 995.0,696" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <line x1="1018.0" y1="636" x2="1018.0" y2="671" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <rect x="472.0" y="668.0" width="318" height="56" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="631.0" y="691.9" font-size="16.5" text-anchor="middle">Сохранить черновик у автора</text>
+  <text x="631.0" y="711.4" font-size="16.5" text-anchor="middle">и вывести причину сбоя</text>
+  <line x1="995.0" y1="696" x2="792.0" y2="696" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <text x="922.5" y="685" font-size="15.5" text-anchor="middle">[сбой вложения]</text>
+  <rect x="81.0" y="668.0" width="310" height="56" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="236.0" y="691.9" font-size="16.5" text-anchor="middle">Оставить черновик для</text>
+  <text x="236.0" y="711.4" font-size="16.5" text-anchor="middle">повторной отправки</text>
+  <line x1="472.0" y1="696" x2="393.0" y2="696" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <rect x="861.0" y="764.0" width="314" height="56" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="1018.0" y="787.9" font-size="16.5" text-anchor="middle">Опубликовать обзор в каталоге</text>
+  <text x="1018.0" y="807.4" font-size="16.5" text-anchor="middle">(выдать publicationId)</text>
+  <line x1="1018.0" y1="719" x2="1018.0" y2="762" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <text x="1092.0" y="745.5" font-size="15.5" text-anchor="middle">[всё записано]</text>
+  <rect x="861.0" y="856.0" width="314" height="56" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="1018.0" y="879.9" font-size="16.5" text-anchor="middle">Передать пакет выбранного отзыва</text>
+  <text x="1018.0" y="899.4" font-size="16.5" text-anchor="middle">(объект, текст, оба снимка)</text>
+  <line x1="1018.0" y1="820" x2="1018.0" y2="854" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <rect x="468.0" y="856.0" width="326" height="56" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="631.0" y="879.9" font-size="16.5" text-anchor="middle">Проверить целостность и сохранить</text>
+  <text x="631.0" y="899.4" font-size="16.5" text-anchor="middle">локальную копию на диск</text>
+  <line x1="861.0" y1="884" x2="796.0" y2="884" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <rect x="79.0" y="856.0" width="314" height="56" rx="16" ry="16" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <text x="236.0" y="879.9" font-size="16.5" text-anchor="middle">Открыть сохранённый отзыв</text>
+  <text x="236.0" y="899.4" font-size="16.5" text-anchor="middle">со снимками без сети</text>
+  <line x1="468.0" y1="884" x2="395.0" y2="884" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <polygon points="236.0,941 257.0,962 236.0,983 215.0,962" fill="#ffffff" stroke="#000" stroke-width="1.8"/>
+  <line x1="236.0" y1="912" x2="236.0" y2="939" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <polyline points="81.0,696 46,696 46,962 213.0,962" fill="none" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <polyline points="826,246 1202,246 1202,962 259.0,962" fill="none" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
+  <circle cx="236.0" cy="1024" r="13.5" fill="#ffffff" stroke="#000" stroke-width="1.9"/>
+  <circle cx="236.0" cy="1024" r="8.3" fill="#000000"/>
+  <line x1="236.0" y1="983" x2="236.0" y2="1008.5" stroke="#000" stroke-width="1.7" marker-end="url(#open-arrow)"/>
 </svg>
